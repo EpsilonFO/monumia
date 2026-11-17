@@ -11,15 +11,27 @@
 @import "@fontsource/inter/latin-600.css";
 @import "@fontsource/inter/latin-700.css";
 
+/* La charte de l'application (frontend/src/index.css), en classes Tailwind :
+   `bg-bleu`, `text-accent`, `border-trait`… Miroir de `C` dans charte.tsx. */
 @theme inline {
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   --font-serif: 'PT Serif', Georgia, 'Times New Roman', serif;
+
+  --color-bleu: #0a369d;
+  --color-bleu-fonce: #08307f;
+  --color-bleu-pale: #eef3ff;
+  --color-accent: #f17105;
+  --color-accent-fonce: #d86304;
+  --color-accent-clair: #ffb878;
+  --color-creme: #fdf9f0;
+  --color-papier: #fffefb;
+  --color-encre: #222b35;
+  --color-encre-doux: #6a7180;
+  --color-trait: #ece3d2;
 }
 
 html {
   scroll-behavior: smooth;
-  /* Les ancres s'arrêtent sous le header fixe (h-16), sans à-coup */
-  scroll-padding-top: 5rem;
 }
 
 html,
@@ -29,40 +41,24 @@ body {
 
 body {
   font-family: var(--font-sans);
-  background: #fdf9f0;
-  color: #222b35;
+  background: var(--color-creme);
+  color: var(--color-encre);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
-  background: #f17105;
-  color: #fdf9f0;
+  background: var(--color-accent);
+  color: var(--color-creme);
 }
 
 :focus-visible {
-  outline: 2px solid #f17105;
+  outline: 3px solid var(--color-accent);
   outline-offset: 3px;
   border-radius: 4px;
 }
 
-@keyframes fade-up {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.fade-up {
-  opacity: 0;
-  animation: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-/* Héros : la recherche du monument se vide en effaçant le texte, comme dans
+/* La recherche du monument se vide en effaçant le texte, comme dans
    l'application ; la croix native de Chrome et Safari ferait doublon. */
 .recherche-monument::-webkit-search-cancel-button {
   -webkit-appearance: none;
@@ -75,255 +71,52 @@ body {
   outline: none;
 }
 
-/* Héros : la photo recule doucement à l'arrivée, une seule fois. */
-@keyframes hero-recul {
+/* Questions-réponses : `<details>` natif, le marqueur est un + / − orange. */
+.faq summary {
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary::after {
+  content: '+';
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--faq-marque, var(--color-accent));
+}
+.faq details[open] summary::after {
+  content: '−';
+}
+
+/* Avis : la bande défile toute seule, la liste y figure deux fois et la
+   boucle revient au début quand la première copie est sortie. */
+@keyframes avis-defile {
   from {
-    transform: scale(1.06);
+    transform: translateX(0);
   }
   to {
-    transform: scale(1);
+    transform: translateX(-50%);
   }
 }
 
-.hero-recul {
-  transform-origin: 72% 60%;
-  animation: hero-recul 9s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+.avis-defile {
+  animation: avis-defile 70s linear infinite;
 }
 
-@keyframes floaty {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
+.avis-bande:hover .avis-defile {
+  animation-play-state: paused;
 }
 
-@keyframes spin-slow {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Au survol, la carte se soulève légèrement, sans pencher. */
+.carte-avis {
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+    box-shadow 0.35s;
 }
-
-@keyframes draw-stroke {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
-@keyframes fade-in {
-  to {
-    opacity: 1;
-  }
-}
-
-/* ── Démo produit : scènes animées ── */
-
-@keyframes pop-in {
-  from {
-    opacity: 0;
-    transform: translateY(12px) scale(0.985);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.demo-pop {
-  opacity: 0;
-  animation: pop-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes chip-select {
-  0% {
-    background: #ffffff;
-    border-color: #ece3d2;
-    color: rgba(34, 43, 53, 0.74);
-    transform: scale(1);
-  }
-  55% {
-    transform: scale(1.07);
-  }
-  100% {
-    background: #0a369d;
-    border-color: #0a369d;
-    color: #ffffff;
-    transform: scale(1);
-  }
-}
-
-@keyframes check-pop {
-  0% {
-    opacity: 0;
-    transform: scale(0);
-  }
-  60% {
-    opacity: 1;
-    transform: scale(1.25);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-.check-pop {
-  opacity: 0;
-  animation: check-pop 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes grow-bar {
-  from {
-    width: 0;
-  }
-  to {
-    width: var(--bar-w, 100%);
-  }
-}
-
-.grow-bar {
-  width: 0;
-  animation: grow-bar 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes toast-in {
-  from {
-    opacity: 0;
-    transform: translateY(16px) scale(0.96);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.toast-in {
-  opacity: 0;
-  animation: toast-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@keyframes pulse-dot {
-  0%,
-  100% {
-    opacity: 0.25;
-  }
-  50% {
-    opacity: 1;
-  }
-}
-
-.pulse-dot {
-  animation: pulse-dot 1.2s ease-in-out infinite;
-}
-
-/* ── Démo guidée : le curseur, ses clics et les enchaînements d’écrans ── */
-
-.demo-cursor {
-  position: absolute;
-  left: 0;
-  top: 0;
-  z-index: 30;
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* À chaque clic, la fleur Monumia éclot sous la pointe du curseur */
-.cursor-bloom {
-  position: absolute;
-  left: -8px;
-  top: -10px;
-  height: 26px;
-  width: 26px;
-  background: #f17105;
-  -webkit-mask-image: url('/logo.svg');
-  mask-image: url('/logo.svg');
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-position: center;
-  mask-position: center;
-  -webkit-mask-size: contain;
-  mask-size: contain;
-  opacity: 0;
-}
-
-@keyframes cursor-bloom {
-  from {
-    opacity: 0.95;
-    transform: scale(0.2);
-  }
-  to {
-    opacity: 0;
-    transform: scale(1.5);
-  }
-}
-
-@keyframes screen-out {
-  to {
-    opacity: 0;
-    transform: translateY(-12px);
-  }
-}
-
-@keyframes screen-in {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes row-flash {
-  0% {
-    box-shadow: none;
-  }
-  40% {
-    box-shadow: 0 0 0 2px rgba(10, 54, 157, 0.5);
-    transform: scale(1.02);
-  }
-  100% {
-    box-shadow: 0 0 0 1.5px rgba(10, 54, 157, 0.35);
-    transform: scale(1);
-  }
-}
-
-@keyframes bell-on {
-  50% {
-    transform: scale(1.25);
-  }
-  100% {
-    background: #feeedd;
-    border-color: #f17105;
-    color: #f17105;
-  }
-}
-
-@keyframes btn-press {
-  50% {
-    transform: scale(0.96);
-  }
-}
-
-/* Les trajectoires du curseur ne sont plus écrites ici : le composant Cursor
-   mesure la position réelle de ses cibles (data-demo) et s'anime en JS,
-   pour des clics toujours centrés quelle que soit la taille d'écran. */
-
-/* Dessins à l’encre sur fond blanc : brightness pousse le papier au blanc pur,
-   puis le multiply le fait disparaître sur fond crème */
-.sketch {
-  filter: brightness(1.14);
-  mix-blend-mode: multiply;
-}
-
-.font-hand {
-  font-family: 'Caveat', 'Bradley Hand', cursive;
+.carte-avis:hover {
+  transform: scale(1.03);
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.25);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -337,10 +130,13 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  .fade-up,
-  .demo-pop,
-  .check-pop,
-  .toast-in {
-    opacity: 1;
+  .avis-defile {
+    animation: none;
+  }
+  .carte-avis:hover {
+    transform: none;
+  }
+  .avis-bande {
+    overflow-x: auto;
   }
 }

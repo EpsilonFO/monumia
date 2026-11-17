@@ -2,15 +2,15 @@ import { useEffect, type ReactNode } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import type { ParseKeys } from 'i18next';
 import { Trans, useTranslation } from 'react-i18next';
-import { C, Clover } from './LandingPage';
+import { C, CHEMINS, Clover } from './charte';
 import { langueCourante, localeIntl } from './i18n';
 
 /* Pages légales : CGU (avec mentions légales) et politique de confidentialité.
    Servies par le fallback SPA de nginx (cf. main.tsx). */
 
 const BASE = import.meta.env.BASE_URL;
-export const CGU_PATH = `${BASE}cgu`;
-export const PRIVACY_PATH = `${BASE}confidentialite`;
+export const CGU_PATH = CHEMINS.cgu;
+export const PRIVACY_PATH = CHEMINS.confidentialite;
 
 // 8 octobre 2026, mis en forme selon la langue au rendu.
 const DERNIERE_MAJ = new Date(2026, 9, 8);

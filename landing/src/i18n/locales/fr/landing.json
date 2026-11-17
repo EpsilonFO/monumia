@@ -1,363 +1,279 @@
 {
   "Commun": {
-    "trouverMesAides": "Trouver mes aides",
-    "trouverLesAides": "Trouver les aides pour mon monument",
-    "exemple": "Exemple",
-    "aidesEstimees": "Aides estimées",
-    "aidesCorrespondent": "12 aides correspondent à votre projet",
-    "chances": "Vos chances d’obtenir ces aides",
-    "elevees": "élevées"
+    "nousContacter": "Nous contacter",
+    "autreQuestion": "Une autre question ? Écrivez-nous à <lien>contact@monumia.fr</lien>"
   },
   "Navigation": {
-    "methode": "Comment ça marche",
-    "equipe": "L’équipe",
-    "tarifs": "Tarifs",
+    "principale": "Navigation principale",
+    "piedDePage": "Pied de page",
+    "commentCaMarche": "Comment ça marche",
     "questions": "Questions",
-    "questionsFrequentes": "Questions fréquentes"
+    "offres": "Offres",
+    "equipe": "Équipe"
   },
   "SelecteurLangue": {
     "libelle": "Langue",
     "fr": "Français",
     "en": "English"
   },
-  "Header": {
-    "retourEnHaut": "Monumia, retour en haut de page",
-    "navigation": "Navigation principale",
-    "monCompte": "Mon compte"
+  "Gabarit": {
+    "allerAuContenu": "Aller au contenu",
+    "accueilAria": "Monumia, accueil",
+    "monCompte": "Mon compte",
+    "mentionsLegales": "Mentions légales",
+    "confidentialite": "Confidentialité",
+    "droits": "© {{annee}} Monumia"
   },
-  "Partenaires": {
-    "referencePar": "Référencé par",
-    "chiffres": "<fort>Plus de 600 aides</fort> de <fort>132 financeurs</fort>, suivies et vérifiées dans 86 départements."
+  "Pages": {
+    "accueil": "Monumia · Trouvez les aides qui financent votre monument",
+    "offres": "Offres · Monumia",
+    "equipe": "L’équipe · Monumia"
   },
-  "PlanFinancement": {
-    "titre": "Plan de financement",
-    "simulation": "Simulation",
-    "chantier": "Charpente d’une église inscrite, ouverte au public",
-    "cout": "Montant des travaux HT",
-    "aides": {
-      "drac": {
-        "nom": "DRAC",
-        "detail": "Monument inscrit"
-      },
-      "creditAgricole": {
-        "nom": "Fondation Crédit Agricole",
-        "detail": "Pays de France"
-      },
-      "charpente": {
-        "nom": "Prix Charpente remarquable",
-        "detail": "Fondation Mérimée"
-      },
-      "boisForet": {
-        "nom": "France Bois Forêt",
-        "detail": "Dotation patrimoine"
-      }
-    },
-    "total": "Aides mobilisables",
-    "duChantier": "du chantier"
+  "Recherche": {
+    "libelle": "Cherchez votre monument dans la base Mérimée",
+    "placeholder": "Nom du monument ou commune",
+    "bouton": "Voir mes aides",
+    "classe": "Classé MH",
+    "inscrit": "Inscrit MH",
+    "inconnue": "Protection inconnue",
+    "aucun": "Aucun monument trouvé pour « {{saisie}} ».",
+    "pasDansLaListe": "Votre monument n’est pas dans la liste ?",
+    "continuer": "Continuer avec « {{saisie}} »"
   },
   "Hero": {
-    "titre1": "Trouvez les aides.",
-    "titre2": "Montez vos dossiers.",
-    "titre3": "Restaurez.",
-    "recherche": {
-      "libelle": "Cherchez votre monument dans la base Mérimée",
-      "placeholder": "Nom du monument ou commune",
-      "bouton": "Voir mes aides",
-      "classe": "Classé MH",
-      "inscrit": "Inscrit MH",
-      "inconnue": "Protection inconnue",
-      "aucun": "Aucun monument trouvé pour « {{saisie}} ».",
-      "pasDansLaListe": "Votre monument n’est pas dans la liste ?",
-      "continuer": "Continuer avec « {{saisie}} »"
-    },
-    "reassurance": "En quelques minutes · Gratuit, sans engagement · Monument protégé ou non",
+    "titre": "Le guichet unique des aides",
+    "titreSuite": "pour le patrimoine monumental",
+    "accroche": "Monumia vous accompagne pour mobiliser les aides publiques et privées pour restaurer et valoriser votre monument.",
+    "reassurance": "En quelques minutes. Gratuit, sans engagement. Monument protégé ou non.",
     "photoAlt": "L’église abbatiale de Bassac et son clocher roman, sous un ciel bleu.",
-    "credit": "Photo : <source>abbaye de Bassac (Charente), JLPC</source>, <licence>CC BY-SA 3.0</licence>, recadrée"
+    "credit": "<source>Abbaye de Bassac</source> · JLPC, <licence>CC BY-SA 3.0</licence>",
+    "referencePar": "Référencé par"
   },
-  "Constat": {
-    "presDUnSurQuatre": "Près d’un sur quatre",
-    "mauvaisEtat": "monuments historiques en mauvais état ou en péril.",
-    "nonProteges": "monuments non protégés en état critique : églises, abbayes, châteaux, manoirs…",
-    "sources": {
-      "ministere": "Ministère de la Culture, État de conservation des monuments historiques immeubles, bilan 2019-2024 (mai 2025)",
-      "fondation": "Fondation du patrimoine, Observatoire du patrimoine non protégé (septembre 2025)"
-    },
-    "maquisTitre": "Un maquis d'aides qui complique la recherche de financements.",
-    "maquisTexte": "Des dizaines de guichets, de l’Europe à la DRAC en passant par les préfectures, les Régions, les Départements, les fondations, les prix-concours… Chacun a ses propres critères d’éligibilité, montants, calendriers… Aujourd’hui, la recherche est complexe et fastidieuse.",
-    "guichets": {
-      "etat": "État · DRAC",
-      "europe": "Europe",
-      "region": "Région",
-      "departement": "Département",
-      "intercommunalite": "Intercommunalité",
-      "prefecture": "Préfecture",
-      "fondations": "Fondations",
-      "mecenat": "Mécénat d’entreprise"
-    }
+  "Video": {
+    "aria": "Vidéo de présentation de Monumia"
   },
-  "RapportSenat": {
-    "altCouverture": "Couverture du rapport d’information n° 865 du Sénat, 7 juillet 2026",
-    "consulter": "Consulter le rapport",
-    "titre": "Le Sénat partage notre constat",
-    "texte": "En juillet 2026, le Sénat recommande un guichet unique des subventions, « assorti d’un portail d’information recensant l’ensemble des dispositifs de soutien disponibles »."
+  "Fonctions": {
+    "trouver": {
+      "titre": "Trouver vos aides",
+      "texte": "Un questionnaire sur votre lieu et votre projet. Le moteur ne garde que les aides auxquelles vous êtes éligible."
+    },
+    "comprendre": {
+      "titre": "Comprendre chaque aide",
+      "texte": "Critères, taux, plafond, calendrier, pièces à fournir et service à contacter, sur une seule fiche."
+    },
+    "monter": {
+      "titre": "Monter vos dossiers",
+      "texte": "La liste des pièces de chaque financeur et un espace documents : une pièce déposée une fois sert à tous vos dossiers."
+    },
+    "alertes": {
+      "titre": "Ne rien rater",
+      "texte": "Une alerte par e-mail quand un guichet ouvre ou va fermer pour l’un de vos projets."
+    },
+    "bouton": "Trouver mes aides gratuitement"
   },
-  "ResultatsExemple": {
-    "drac": {
-      "nom": "Aide de l’État (DRAC) · restauration",
-      "montant": "15 à 40 %"
-    },
-    "region": {
-      "nom": "Aide de la Région · patrimoine",
-      "montant": "jusqu’à 25 000 €"
-    },
-    "fondation": {
-      "nom": "Fondation du patrimoine",
-      "montant": "Réduction d’impôt"
-    },
-    "mecenat": {
-      "nom": "Mécénat d’entreprise",
-      "montant": "Sur dossier"
-    }
+  "Chiffres": {
+    "aides": "aides référencées et vérifiées",
+    "sources": "sources officielles suivies en continu"
   },
-  "SceneTrouver": {
-    "question": "Question 5 <sur>sur 12</sur>",
-    "porteurs": "Quelles entités, autour du monument, pourraient déposer une demande d’aide ?",
-    "porteurAide": "Le porteur n’est pas forcément le propriétaire du monument.",
-    "particulier": "Particulier (personne physique)",
-    "sci": "SCI",
-    "association": "Association loi 1901",
-    "partiesProtegees": "Les travaux portent-ils sur les parties protégées du monument (celles visées par le classement ou l’inscription) ?",
-    "oui": "Oui",
-    "non": "Non",
-    "recherche": "Monumia cherche toutes les aides pour votre projet…",
-    "fourchette": "<min></min> – <max></max> €",
-    "fiche": {
-      "titre": "Fiche de l’aide",
-      "conditions": "Conditions et montants expliqués",
-      "contact": "La personne à contacter",
-      "documents": "La liste des 12 documents à fournir"
-    }
+  "Citation": {
+    "texte": "[Citation d’Henri d’Anselme, une à deux phrases sur le patrimoine et Monumia]",
+    "auteur": "Henri d’Anselme, auteur, producteur et présentateur des « Chemins du Patrimoine »",
+    "photoAlt": "Portrait d’Henri d’Anselme"
   },
-  "SceneVeille": {
-    "titre": "Vos dates à retenir",
-    "dates": {
-      "fondation": {
-        "nom": "Fondation du patrimoine · les candidatures ouvrent",
-        "date": "15 mars"
-      },
-      "etat": {
-        "nom": "Aide de l’État · dernier jour pour déposer",
-        "date": "2 avril"
-      },
-      "region": {
-        "nom": "Région · nouvelle aide pour le patrimoine",
-        "date": "30 juin"
-      }
-    },
-    "alerteActivee": "Alerte activée : vous serez prévenu à temps",
-    "alerteMonumia": "Alerte Monumia",
-    "nouvelleAide": "Nouvelle aide pour votre manoir",
-    "mecenat": "Mécénat"
+  "Senat": {
+    "surtitre": "Le Sénat partage notre constat",
+    "texte": "En juillet 2026, le Sénat recommande un guichet unique des subventions, « assorti d’un portail d’information recensant l’ensemble des dispositifs de soutien disponibles ».",
+    "source": "Rapport d’information n° 865 du Sénat, 7 juillet 2026",
+    "bouton": "Consulter le rapport",
+    "altCouverture": "Couverture du rapport d’information n° 865 du Sénat, 7 juillet 2026"
   },
-  "SceneDossiers": {
-    "titre": "Vos projets en cours",
-    "projets": {
-      "toiture": {
-        "nom": "Restauration de la toiture",
-        "statut": "Dossier en préparation"
+  "Avis": {
+    "titre": "Ils ont utilisé Monumia",
+    "etoiles": "5 étoiles sur 5",
+    "liste": {
+      "avis1": {
+        "nom": "[Prénom N.]",
+        "role": "[Propriétaire, château de …]",
+        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
+        "photoAlt": "[Photo]"
       },
-      "vitraux": {
-        "nom": "Vitraux de la chapelle",
-        "statut": "Recherche d’aides en cours"
+      "avis2": {
+        "nom": "[Prénom N.]",
+        "role": "[Propriétaire, château de …]",
+        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
+        "photoAlt": "[Photo]"
       },
-      "electricite": {
-        "nom": "Mise aux normes électriques",
-        "statut": "À démarrer"
-      }
-    },
-    "pieces": {
-      "devis": "Devis des artisans",
-      "photos": "Photos de la toiture",
-      "financement": "Plan de financement",
-      "abf": "Avis de l’Architecte des Bâtiments de France"
-    },
-    "documentsProjet": "Documents du projet · partagés avec votre architecte",
-    "telecharger": "Télécharger le dossier complet",
-    "pret": "Dossier complet, prêt à envoyer"
-  },
-  "Demo": {
-    "titre": "Monumia en action",
-    "missions": "Les trois missions de Monumia",
-    "categories": {
-      "trouver": {
-        "onglet": "Trouver mes aides",
-        "titre": "Trouvez toutes vos aides"
+      "avis3": {
+        "nom": "[Prénom N.]",
+        "role": "[Propriétaire, château de …]",
+        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
+        "photoAlt": "[Photo]"
       },
-      "dossiers": {
-        "onglet": "Monter mon dossier",
-        "titre": "Montez et pilotez vos dossiers"
+      "avis4": {
+        "nom": "[Prénom N.]",
+        "role": "[Propriétaire, château de …]",
+        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
+        "photoAlt": "[Photo]"
       },
-      "veille": {
-        "onglet": "Ne rien rater",
-        "titre": "Ne ratez plus jamais une opportunité"
-      }
-    },
-    "fonctionnalites": {
-      "questionnaire": {
-        "titre": "Un questionnaire simple",
-        "texte": "Quelques questions sur votre lieu et votre projet. Plus vos réponses sont précises, plus les résultats le sont."
+      "avis5": {
+        "nom": "[Prénom N.]",
+        "role": "[Propriétaire, château de …]",
+        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
+        "photoAlt": "[Photo]"
       },
-      "moteur": {
-        "titre": "Un moteur de recherche d’aides",
-        "texte": "Vos réponses sont croisées avec l’ensemble des financements existants, pour ne remonter que les aides auxquelles vous êtes réellement éligible."
-      },
-      "fiche": {
-        "titre": "Une fiche claire pour chaque aide",
-        "texte": "Conditions, montants, documents à fournir et personne à contacter : le mode d’emploi de chaque financement."
-      },
-      "cloud": {
-        "titre": "Cloud pour stocker vos documents",
-        "texte": "Devis, photos, plans : tout est rangé, classé et partageable. Invitez votre architecte ou vos artisans à y travailler avec vous."
-      },
-      "pieces": {
-        "titre": "La liste exacte des documents à fournir",
-        "texte": "Pour chaque aide, Monumia vous donne la liste précise des pièces demandées. Une fois tout réuni, téléchargez le dossier complet, prêt à envoyer."
-      },
-      "suivi": {
-        "titre": "Assurer un suivi de vos démarches",
-        "texte": "Pilotez l’état d’avancement de vos demandes, de « en cours de préparation » à « accordée »."
-      },
-      "tableauDeBord": {
-        "titre": "Un tableau de bord de suivi",
-        "texte": "Une vue d’ensemble de tous vos projets. Menez plusieurs projets de front sans rien perdre de vue."
-      },
-      "alertes": {
-        "titre": "Des alertes avant chaque échéance",
-        "texte": "Monumia vous prévient à l’approche de chaque date limite qui vous concerne, à temps pour déposer."
-      },
-      "veille": {
-        "titre": "Une veille sur vos financements",
-        "texte": "Au-delà de vos projets en cours, Monumia identifie en continu les aides auxquelles votre monument est éligible."
+      "avis6": {
+        "nom": "[Prénom N.]",
+        "role": "[Propriétaire, château de …]",
+        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
+        "photoAlt": "[Photo]"
       }
     }
   },
-  "Team": {
-    "titre": "Car nous avons décidé de ne plus attendre.",
-    "sousTitre": "Ensemble, nous portons Monumia.",
-    "membres": {
-      "paul": {
-        "alt": "Portrait de Paul, cofondateur de Monumia",
-        "description": "Cofondateur, vision et développement commercial. À l’origine de Monumia."
-      },
-      "felix": {
-        "alt": "Portrait de Félix, cofondateur de Monumia",
-        "description": "Cofondateur, conception et développement. Expert en intelligence artificielle. Il a construit la plateforme."
-      },
-      "henri": {
-        "alt": "Portrait d’Henri d’Anselme, ambassadeur de Monumia",
-        "description": "Ambassadeur. Auteur, producteur et présentateur des « Chemins du Patrimoine »."
-      }
-    }
-  },
-  "Tarifs": {
-    "titre": "Des offres adaptées à vos besoins",
-    "nousContacter": "Nous contacter",
-    "decouverte": {
-      "nom": "Découverte",
-      "public": "gratuit",
-      "accroche": "Trouvez toutes les aides de votre monument.",
-      "intro1": "Vous répondez à quelques questions sur votre monument, sa protection et votre projet.",
-      "intro2": "Nous croisons vos réponses avec plus de 400 aides, de l’État aux fondations, et vous rendons celles auxquelles votre projet peut prétendre, avec le taux et le plafond annoncés par chaque financeur.",
-      "avantages": {
-        "monument": "1 monument, 2 projets",
-        "detail": "Pour chaque aide : critères, taux et plafond, calendrier, pièces exigées, service instructeur",
-        "prix": "Les prix et appels à projets, cherchés au même titre que les subventions",
-        "checklist": "La checklist des pièces réclamées par chaque financeur",
-        "documents": "Un espace documents, classé par type, où vos pièces déposées une fois servent tous vos dossiers"
-      },
-      "resume": "Sans carte bancaire, sans engagement.",
-      "note": "Un projet correspond à un chantier. Reprendre la couverture, c’en est un. Accueillir une compagnie en résidence, c’en est un autre. Les financeurs ne sont pas les mêmes."
-    },
-    "veille": {
-      "nom": "Veille",
-      "public": "pour un monument en activité",
-      "badge": "Le plus choisi",
-      "accroche": "Vous ne cherchez plus vos aides. Elles vous sont signalées.",
-      "intro1": "Veille suit vos projets toute l’année et vous prévient à chaque ouverture ou fermeture imminente de guichet.",
-      "intro2": "Remplissez un questionnaire une fois. Votre profil reste actif toute l’année. Dès qu’une aide s’ouvre et que l’un de vos projets y est éligible, vous recevez l’alerte avec la date de clôture et les pièces à réunir.",
-      "inclut": "Tout Découverte, plus :",
-      "avantages": {
-        "projets": "Projets illimités",
-        "echeancier": "Notifications par mail des fermetures imminentes de périodes de candidature",
-        "aVenir": "Les aides à venir dévoilées dès leur annonce",
-        "equipe": "Invitez votre architecte, vos artisans ou un assistant sur un projet"
-      }
-    },
-    "multi": {
-      "nom": "Multi-monuments",
-      "public": "pour les propriétaires de plusieurs monuments",
-      "accroche": "Tous vos monuments sur un seul tableau de bord.",
-      "intro1": "Veille couvre un monument. Multi-monuments les réunit tous.",
-      "intro2": "Plusieurs monuments, autant de calendriers de dépôt et d’intervenants à coordonner. Ils tiennent dans une seule vue.",
-      "inclut": "Tout Veille, plus :",
-      "avantages": {
-        "monuments": "Monuments illimités, chacun avec ses projets, ses documents et son équipe",
-        "tableauDeBord": "Le tableau de bord consolidé : tous les projets, toutes les échéances, sur un seul calendrier",
-        "documents": "Un espace documents distinct par monument, sans confusion entre deux dossiers"
-      }
-    }
+  "AppelFinal": {
+    "titre": "Mobilisez enfin toutes les aides pour restaurer et valoriser votre monument.",
+    "reassurance": "Gratuit, sans engagement"
   },
   "Faq": {
     "titre": "Vos questions, nos réponses",
-    "contact": "Pour toutes vos questions supplémentaires, merci de nous contacter : <lien>contact@monumia.fr</lien>",
     "questions": {
       "public": {
         "question": "À qui s’adresse Monumia ?",
         "reponse": "À tous ceux qui ont un lieu à entretenir ou à faire vivre : propriétaires privés, communes et collectivités."
       },
       "nonProtege": {
-        "question": "Mon lieu n’est ni classé, ni inscrit. Ai-je quand même droit à des aides ?",
-        "reponse": "Très souvent, oui. Les Monuments historiques ne représentent qu’une petite partie du patrimoine : les monuments non protégés peuvent eux aussi bénéficier d’aides financières. Le questionnaire tient compte de la situation exacte de votre lieu."
+        "question": "Mon lieu n’est ni classé ni inscrit. Ai-je droit à des aides ?",
+        "reponse": "Très souvent, oui. Les monuments non protégés ont eux aussi accès à des financements, et le questionnaire tient compte de la situation exacte de votre lieu."
       },
       "financements": {
         "question": "Quels types de financements trouvez-vous ?",
-        "reponse": "Les aides publiques (État et DRAC, régions, départements, communes), les fondations et le mécénat d’entreprise (Fondation du patrimoine, Dassault, Crédit Agricole, French Heritage Society…), ainsi que certaines aides européennes."
+        "reponse": "Les aides publiques (État et DRAC, Régions, Départements, communes), certaines aides européennes, les fondations et le mécénat d’entreprise (Fondation du patrimoine, Dassault, Crédit Agricole, French Heritage Society…)."
       },
       "informatique": {
         "question": "Je ne suis pas à l’aise avec l’informatique. Est-ce pour moi ?",
-        "reponse": "Oui, Monumia a été pensé pour vous. Le parcours avance pas à pas, les questions sont posées en langage simple et chaque terme technique est expliqué. Et si vous êtes bloqué, nous vous répondons par e-mail."
+        "reponse": "Oui. Le parcours avance pas à pas, les questions sont posées en langage simple et chaque terme technique est expliqué. Si vous êtes bloqué, nous vous répondons par e-mail."
       },
       "depot": {
         "question": "Monumia dépose-t-il les demandes à ma place ?",
-        "reponse": "Non, et c’est un choix. Monumia identifie les aides, vous explique les règles, rassemble vos pièces et prépare un dossier complet, prêt à transmettre. Vous restez maître de vos demandes ; nous vous épargnons les dizaines d’heures de recherche et de préparation."
-      },
-      "prix": {
-        "question": "Combien ça coûte ?",
-        "reponse": "Découverte est gratuite, sans carte bancaire : un monument, deux projets, le détail de chaque aide, l’espace documents et l’aide au montage des dossiers. Veille ajoute les projets illimités, l’échéancier, les alertes avant chaque clôture et l’invitation de collaborateurs. Multi-monuments comprend tout ce que propose Veille et réunit plusieurs monuments sur un seul tableau de bord. Pour les offres payantes, prenez rendez-vous via notre lien Calendly ou écrivez-nous par e-mail : nous en discutons ensemble et vous proposons un devis adapté."
+        "reponse": "Non, et c’est un choix. Monumia identifie les aides, explique les règles, rassemble vos pièces et prépare un dossier complet. Vous restez maître de vos demandes."
       },
       "sources": {
         "question": "D’où viennent vos informations ?",
-        "reponse": "Notre base de données est construite à partir des publications officielles des financeurs (administrations, collectivités, fondations) et tenue à jour en continu. Chaque fiche indique ses sources et les contacts utiles."
+        "reponse": "Des publications officielles des financeurs (administrations, collectivités, fondations), tenues à jour en continu. Chaque fiche indique ses sources et les contacts utiles."
       }
     }
   },
-  "FinalCta": {
-    "titre": "Mobilisez enfin toutes les aides pour restaurer, ouvrir ou animer votre monument.",
-    "reassurance": "Gratuit · Sans engagement"
+  "Offres": {
+    "surtitre": "Offres",
+    "titre": "Des offres adaptées à vos besoins",
+    "intro": "La recherche d’aides est gratuite. Pour les offres payantes, écrivez-nous : nous fixons le tarif ensemble.",
+    "badge": "Le plus choisi",
+    "decouverte": {
+      "nom": "Découverte",
+      "pour": "Gratuit, sans carte bancaire",
+      "accroche": "Trouvez toutes les aides de votre monument.",
+      "avantages": {
+        "monument": "1 monument, 2 projets",
+        "detail": "Critères, taux, plafond, calendrier et pièces de chaque aide",
+        "prix": "Les prix et appels à projets",
+        "documents": "Un espace documents commun à tous vos dossiers"
+      },
+      "bouton": "Trouver mes aides"
+    },
+    "veille": {
+      "nom": "Veille",
+      "pour": "Pour un monument en activité",
+      "accroche": "Vous ne cherchez plus vos aides. Elles vous sont signalées.",
+      "avantages": {
+        "projets": "Tout Découverte, projets illimités",
+        "alertes": "Alerte par e-mail avant chaque clôture de guichet",
+        "aVenir": "Les aides à venir, dès leur annonce",
+        "equipe": "Votre architecte et vos artisans invités sur un projet"
+      }
+    },
+    "multi": {
+      "nom": "Multi-monuments",
+      "pour": "Pour les propriétaires de plusieurs monuments",
+      "accroche": "Tous vos monuments sur un seul tableau de bord.",
+      "avantages": {
+        "monuments": "Tout Veille, monuments illimités",
+        "calendrier": "Un calendrier commun pour toutes les échéances",
+        "documents": "Un espace documents par monument"
+      }
+    },
+    "faq": {
+      "titre": "Questions sur les offres",
+      "questions": {
+        "cout": {
+          "question": "Combien coûtent les offres payantes ?",
+          "reponse": "Découverte est gratuite, sans carte bancaire. Pour Veille et Multi-monuments, écrivez-nous : nous en discutons ensemble et vous proposons un devis adapté à votre lieu."
+        },
+        "projet": {
+          "question": "Qu’est-ce qu’un projet ?",
+          "reponse": "Un projet correspond à un chantier. Reprendre la couverture, c’en est un. Accueillir une compagnie en résidence, c’en est un autre. Les financeurs ne sont pas les mêmes."
+        }
+      }
+    }
   },
-  "Footer": {
-    "slogan": "Toutes les aides au patrimoine. Un seul endroit.",
-    "citation": "« Au service de celles et ceux qui font vivre le patrimoine bâti. »",
-    "concuEnFrance": "Conçu en France.",
-    "planDuSite": "Plan du site",
-    "decouvrir": "Découvrir",
-    "contact": "Contact",
-    "mentionsLegales": "Mentions légales",
-    "cgu": "Conditions générales d'utilisation",
-    "confidentialite": "Politique de confidentialité",
-    "droits": "© {{annee}} Monumia. Tous droits réservés."
-  },
-  "LandingPage": {
-    "allerAuContenu": "Aller au contenu"
+  "Equipe": {
+    "surtitre": "L’équipe",
+    "titre": "Comment Monumia est né",
+    "genese": {
+      "p1": "En décembre 2024, Notre-Dame de Paris rouvre ses portes. J’ai 18 ans et je rentre de voyages sur plusieurs continents. Je me rends compte que je connais mal mon propre pays, et que son patrimoine souffre sans que beaucoup de gens le sachent.",
+      "p2": "La première esquisse de Monumia date de ces semaines-là. Une question de départ : pourquoi tant de petits châteaux et de communes ne connaissent-ils que la DRAC et la Fondation du patrimoine, alors que des centaines d’aides existent ?",
+      "p3": "Félix m’a rejoint pour construire la plateforme, puis Henri pour la faire connaître. Rien ne nous prédestinait à travailler ensemble. Nous avons décidé de ne plus attendre.",
+      "signature": "Paul Vacheret, cofondateur"
+    },
+    "reperes": {
+      "aria": "Repères",
+      "liste": {
+        "r1": {
+          "date": "Décembre 2024",
+          "texte": "Réouverture de Notre-Dame. Première esquisse du projet."
+        },
+        "r2": {
+          "date": "Décembre 2025",
+          "texte": "Entrée au Ventures Lab de l’incubateur emlyon."
+        },
+        "r3": {
+          "date": "Juillet 2026",
+          "texte": "Premier test en conditions réelles, au château de Paley."
+        },
+        "r4": {
+          "date": "Septembre 2026",
+          "texte": "Bêta ouverte à plus de 50 testeurs. Monumia est référencé par la Demeure Historique."
+        },
+        "r5": {
+          "date": "[À compléter]",
+          "texte": "[Prochain jalon]"
+        }
+      }
+    },
+    "titreMembres": "Ensemble, nous portons Monumia",
+    "membres": {
+      "paul": {
+        "nom": "Paul Vacheret",
+        "role": "Cofondateur",
+        "texte": "Vision et développement commercial. À l’origine de Monumia.",
+        "alt": "Portrait de Paul, cofondateur de Monumia"
+      },
+      "felix": {
+        "nom": "Félix Ollivier",
+        "role": "Cofondateur",
+        "texte": "Conception et développement. Expert en intelligence artificielle, il a construit la plateforme.",
+        "alt": "Portrait de Félix, cofondateur de Monumia"
+      },
+      "henri": {
+        "nom": "Henri d’Anselme",
+        "role": "Ambassadeur",
+        "texte": "Auteur, producteur et présentateur des « Chemins du Patrimoine ».",
+        "alt": "Portrait d’Henri d’Anselme, ambassadeur de Monumia"
+      }
+    },
+    "devise": "Monumia, au service de ceux qui font vivre le patrimoine.",
+    "partenaires": {
+      "demeureHistorique": "Entreprise référencée par la Demeure Historique"
+    },
+    "trouver": "Trouver les aides de mon monument",
+    "ecrire": "Écrire à l’équipe"
   }
 }
