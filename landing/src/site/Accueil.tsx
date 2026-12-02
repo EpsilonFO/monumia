@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 import { BASE } from '../charte';
-import { BoutonEntree, Bouton, COLONNE, Compteur, MotsReveles, Questions, TitreSection, mouvementReduit } from './composants';
+import { BoutonEntree, Bouton, COLONNE, Compteur, Questions, TitreSection, mouvementReduit } from './composants';
 import { Gabarit } from './Gabarit';
 import { RechercheMonument } from './RechercheMonument';
 
@@ -235,33 +235,26 @@ function Chiffres() {
 }
 
 /* ────────────────────────────────────────────
-   La grande citation d'Henri d'Anselme
+   Henri d'Anselme : sa photo, puis sa présentation
    ──────────────────────────────────────────── */
 
 function Citation() {
   const { t } = useTranslation();
-  const guillemet =
-    'absolute font-serif font-bold leading-none text-bleu h-[66px] text-[130px] min-[761px]:h-[110px] min-[761px]:text-[220px]';
   return (
     <section className={SECTION} style={{ background: 'linear-gradient(160deg, #ecf1fa 0%, #f7f9fd 35%, #fff 70%)' }}>
       <div className={COLONNE}>
-        <figure className="relative mx-auto max-w-[1180px] px-2 pb-[70px] pt-14 text-center min-[761px]:px-[120px] min-[761px]:pb-[60px] min-[761px]:pt-[70px]">
-          <span aria-hidden="true" className={`${guillemet} -left-1.5 -top-3.5 min-[761px]:-top-5 min-[761px]:left-0`}>
-            “
-          </span>
-          <blockquote className="mx-auto mb-[34px] max-w-[880px] font-sans text-[clamp(20px,2.1vw,28px)] font-bold leading-[1.5] text-[#1e2a3a]">
-            <MotsReveles texte={t('Citation.texte')} />
-          </blockquote>
-          <figcaption className="mb-[34px] text-[clamp(16px,1.4vw,19px)] font-bold text-bleu">{t('Citation.auteur')}</figcaption>
+        <figure className="mx-auto max-w-[760px] text-center">
           <img
             src={`${BASE}img/henri-danselme.jpg`}
             alt={t('Citation.photoAlt')}
             loading="lazy"
-            className="mx-auto block h-[150px] w-[150px] rounded-full object-cover object-[50%_35%]"
+            className="mx-auto mb-7 block h-[180px] w-[180px] rounded-full object-cover object-[50%_35%] min-[761px]:h-[220px] min-[761px]:w-[220px]"
           />
-          <span aria-hidden="true" className={`${guillemet} -right-1.5 bottom-2.5 min-[761px]:-bottom-[30px] min-[761px]:right-0`}>
-            ”
-          </span>
+          <figcaption>
+            <p className="mb-1 font-serif text-[clamp(24px,2.4vw,32px)] text-bleu">{t('Citation.nom')}</p>
+            <p className="mb-6 text-[15px] font-semibold text-accent">{t('Citation.role')}</p>
+            <p className="text-[clamp(17px,1.5vw,20px)] leading-[1.7] text-[#1e2a3a]">{t('Citation.texte')}</p>
+          </figcaption>
         </figure>
       </div>
     </section>
@@ -313,13 +306,11 @@ function RapportSenat() {
    et se déclare ici.
    ──────────────────────────────────────────── */
 
-const AVIS: Array<{ id: 'avis1' | 'avis2' | 'avis3' | 'avis4' | 'avis5' | 'avis6'; photo?: string }> = [
+const AVIS: Array<{ id: 'avis1' | 'avis2' | 'avis3' | 'avis4'; photo?: string }> = [
   { id: 'avis1' },
   { id: 'avis2' },
   { id: 'avis3' },
   { id: 'avis4' },
-  { id: 'avis5' },
-  { id: 'avis6' },
 ];
 
 function CarteAvis({ id, photo, doublon }: (typeof AVIS)[number] & { doublon: boolean }) {
@@ -332,7 +323,10 @@ function CarteAvis({ id, photo, doublon }: (typeof AVIS)[number] & { doublon: bo
       <header className="mb-4 flex justify-between gap-4">
         <div>
           <h3 className="mb-1 font-sans text-[18px] font-bold">{t(`Avis.liste.${id}.nom`)}</h3>
-          <p className="mb-2 text-[15px] text-encre-doux">{t(`Avis.liste.${id}.role`)}</p>
+          {/* Un avis signé par le seul domaine n'a pas de ligne de rôle. */}
+          {t(`Avis.liste.${id}.role`) && (
+            <p className="mb-2 text-[15px] text-encre-doux">{t(`Avis.liste.${id}.role`)}</p>
+          )}
           <p className="text-[20px] leading-none tracking-[2px] text-[#f5b400]" aria-label={t('Avis.etoiles')}>
             ★★★★★
           </p>
@@ -378,7 +372,7 @@ function AppelFinal() {
   return (
     <section className="bg-white py-[100px] text-center text-encre">
       <div className={COLONNE}>
-        <h2 className="mx-auto mb-8 max-w-[720px] font-serif text-[clamp(30px,3.4vw,42px)] font-bold leading-[1.15] tracking-[-0.01em] text-bleu">
+        <h2 className="mx-auto mb-8 max-w-[720px] font-serif text-[clamp(30px,3.4vw,42px)] font-normal leading-[1.15] tracking-[-0.01em] text-bleu">
           {t('AppelFinal.titre')}
         </h2>
         <RechercheMonument emplacement="final" />

@@ -76,8 +76,9 @@
     "sources": "sources officielles suivies en continu"
   },
   "Citation": {
-    "texte": "[Citation d’Henri d’Anselme, une à deux phrases sur le patrimoine et Monumia]",
-    "auteur": "Henri d’Anselme, auteur, producteur et présentateur des « Chemins du Patrimoine »",
+    "nom": "Henri d’Anselme",
+    "role": "Cofondateur",
+    "texte": "28 ans, philosophe de formation, Henri est producteur, auteur de deux livres et influenceur patrimoine. Fondateur du média Le Chant des Cathédrales, il présente la série documentaire Les Chemins du Patrimoine sur Canal+ et tient une chronique sur Europe 1. Chez Monumia, il met son réseau et sa voix au service de la plateforme et veut rassembler autour d’elle une jeune génération décidée à sauver nos monuments.",
     "photoAlt": "Portrait d’Henri d’Anselme"
   },
   "Senat": {
@@ -92,40 +93,28 @@
     "etoiles": "5 étoiles sur 5",
     "liste": {
       "avis1": {
-        "nom": "[Prénom N.]",
-        "role": "[Propriétaire, château de …]",
-        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
-        "photoAlt": "[Photo]"
+        "nom": "Château de Varambon",
+        "role": "Gabrielle Corvoisier",
+        "texte": "« Très belle plateforme, menée de façon professionnelle et constructive. Outil très utile. »",
+        "photoAlt": "Château de Varambon"
       },
       "avis2": {
-        "nom": "[Prénom N.]",
-        "role": "[Propriétaire, château de …]",
-        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
-        "photoAlt": "[Photo]"
+        "nom": "Domaine de Brie",
+        "role": "Patrick RENE",
+        "texte": "« La plateforme est prometteuse ! Hâte de la savoir opérationnelle… et de m’en servir. »",
+        "photoAlt": "Domaine de Brie"
       },
       "avis3": {
-        "nom": "[Prénom N.]",
-        "role": "[Propriétaire, château de …]",
-        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
-        "photoAlt": "[Photo]"
+        "nom": "Château de Montastruc",
+        "role": "Philippe de Fitte",
+        "texte": "« Monumia est une magnifique initiative que nous attendions tous sans l’espérer. L’utilisation est d’une simplicité remarquable. Le résultat synthétique et très concret redonne du courage pour aborder nos grands projets et les entreprendre. Bravo et merci ! »",
+        "photoAlt": "Château de Montastruc"
       },
       "avis4": {
-        "nom": "[Prénom N.]",
-        "role": "[Propriétaire, château de …]",
-        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
-        "photoAlt": "[Photo]"
-      },
-      "avis5": {
-        "nom": "[Prénom N.]",
-        "role": "[Propriétaire, château de …]",
-        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
-        "photoAlt": "[Photo]"
-      },
-      "avis6": {
-        "nom": "[Prénom N.]",
-        "role": "[Propriétaire, château de …]",
-        "texte": "« [Quelques lignes de commentaire sur Monumia.] »",
-        "photoAlt": "[Photo]"
+        "nom": "Château de Paley",
+        "role": "Ismaël Murat El Hakim",
+        "texte": "« J’ai cherché seul pendant des mois. En cinq minutes, Monumia m’a donné une liste que je n’avais jamais eue en entier, avec les personnes à appeler. »",
+        "photoAlt": "Château de Paley"
       }
     }
   },
