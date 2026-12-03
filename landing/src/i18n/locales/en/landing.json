@@ -76,9 +76,8 @@
     "sources": "official sources tracked continuously"
   },
   "Citation": {
-    "nom": "Henri d’Anselme",
-    "role": "Co-founder",
-    "texte": "Aged 28 and trained in philosophy, Henri is a producer, the author of two books and a heritage influencer. Founder of the media outlet Le Chant des Cathédrales, he presents the documentary series Les Chemins du Patrimoine on Canal+ and has a regular slot on Europe 1. At Monumia, he puts his network and his voice to work for the platform and wants to bring together a young generation determined to save our monuments.",
+    "texte": "Monumia meets the essential need for transparency and decentralisation in both tangible and intangible heritage. Owners and institutions finally have their own platform for exchanging and sharing experience, free from all bureaucracy!",
+    "auteur": "Henri d’Anselme, co-founder of Monumia",
     "photoAlt": "Portrait of Henri d’Anselme"
   },
   "Senat": {
@@ -242,20 +241,20 @@
       "paul": {
         "nom": "Paul Vacheret",
         "role": "Co-founder",
-        "texte": "Vision and business development. The person behind Monumia.",
+        "texte": "Aged 20 and a student entrepreneur at emlyon business school, Paul started the project. Having discovered this fascinating heritage, he is keen to put his other passion, entrepreneurship, to work for our monuments. He is convinced that technology, used well, opens extraordinary doors for this exceptional heritage.",
         "alt": "Portrait of Paul, co-founder of Monumia"
       },
       "felix": {
         "nom": "Félix Ollivier",
         "role": "Co-founder",
-        "texte": "Product design and development. An artificial intelligence expert, he built the platform.",
+        "texte": "Aged 22, with a Master’s in Mathematics and Artificial Intelligence from Université Paris-Saclay. He designed and built the platform, after working with CAC 40 companies on cutting-edge AI tools.",
         "alt": "Portrait of Félix, co-founder of Monumia"
       },
       "henri": {
         "nom": "Henri d’Anselme",
-        "role": "Ambassador",
-        "texte": "Writer, producer and presenter of ‘Les Chemins du Patrimoine’.",
-        "alt": "Portrait of Henri d’Anselme, Monumia ambassador"
+        "role": "Co-founder",
+        "texte": "Aged 28 and trained in philosophy, Henri is a producer, the author of two books and a heritage influencer. Founder of the media outlet Le Chant des Cathédrales, he presents the documentary series Les Chemins du Patrimoine on Canal+ and has a regular slot on Europe 1. At Monumia, he puts his network and his voice to work for the platform and wants to bring together a young generation determined to save our monuments.",
+        "alt": "Portrait of Henri d’Anselme, co-founder of Monumia"
       }
     },
     "devise": "Monumia, serving everyone who keeps heritage alive.",

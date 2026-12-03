@@ -224,7 +224,9 @@ export function Compteur({ valeur, prefixe = '' }: { valeur: number; prefixe?: s
 /* Un texte dont les mots apparaissent un à un quand on arrive dessus. */
 export function MotsReveles({ texte }: { texte: string }) {
   const { ref, enVue } = useEnVue<HTMLSpanElement>(0.4);
-  const mots = texte.trim().split(/\s+/);
+  // Les espaces insécables (avant « ! », « ? », « : ») ne séparent pas deux mots :
+  // la ponctuation reste collée au mot qui la précède.
+  const mots = texte.trim().split(/[^\S  ]+/);
   return (
     <span ref={ref}>
       {mots.map((mot, i) => (

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Trans, useTranslation } from 'react-i18next';
 import { BASE } from '../charte';
-import { BoutonEntree, Bouton, COLONNE, Compteur, Questions, TitreSection, mouvementReduit } from './composants';
+import { BoutonEntree, Bouton, COLONNE, Compteur, MotsReveles, Questions, TitreSection, mouvementReduit } from './composants';
 import { Gabarit } from './Gabarit';
 import { RechercheMonument } from './RechercheMonument';
 
@@ -235,26 +235,34 @@ function Chiffres() {
 }
 
 /* ────────────────────────────────────────────
-   Henri d'Anselme : sa photo, puis sa présentation
+   La grande citation d'Henri d'Anselme, sous sa photo (sa présentation est
+   sur la page Équipe)
    ──────────────────────────────────────────── */
 
 function Citation() {
   const { t } = useTranslation();
+  const guillemet =
+    'absolute font-serif font-bold leading-none text-bleu h-[66px] text-[130px] min-[761px]:h-[110px] min-[761px]:text-[220px]';
   return (
     <section className={SECTION} style={{ background: 'linear-gradient(160deg, #ecf1fa 0%, #f7f9fd 35%, #fff 70%)' }}>
       <div className={COLONNE}>
-        <figure className="mx-auto max-w-[760px] text-center">
+        <figure className="relative mx-auto max-w-[1180px] px-2 pb-[70px] pt-14 text-center min-[761px]:px-[120px] min-[761px]:pb-[60px] min-[761px]:pt-[70px]">
+          <span aria-hidden="true" className={`${guillemet} -left-1.5 -top-3.5 min-[761px]:-top-5 min-[761px]:left-0`}>
+            “
+          </span>
           <img
             src={`${BASE}img/henri-danselme.jpg`}
             alt={t('Citation.photoAlt')}
             loading="lazy"
-            className="mx-auto mb-7 block h-[180px] w-[180px] rounded-full object-cover object-[50%_35%] min-[761px]:h-[220px] min-[761px]:w-[220px]"
+            className="mx-auto mb-[34px] block h-[150px] w-[150px] rounded-full object-cover object-[50%_35%]"
           />
-          <figcaption>
-            <p className="mb-1 font-serif text-[clamp(24px,2.4vw,32px)] text-bleu">{t('Citation.nom')}</p>
-            <p className="mb-6 text-[15px] font-semibold text-accent">{t('Citation.role')}</p>
-            <p className="text-[clamp(17px,1.5vw,20px)] leading-[1.7] text-[#1e2a3a]">{t('Citation.texte')}</p>
-          </figcaption>
+          <blockquote className="mx-auto mb-[34px] max-w-[880px] font-sans text-[clamp(20px,2.1vw,28px)] font-bold leading-[1.5] text-[#1e2a3a]">
+            <MotsReveles texte={t('Citation.texte')} />
+          </blockquote>
+          <figcaption className="text-[clamp(16px,1.4vw,19px)] font-bold text-bleu">{t('Citation.auteur')}</figcaption>
+          <span aria-hidden="true" className={`${guillemet} -right-1.5 bottom-2.5 min-[761px]:-bottom-[30px] min-[761px]:right-0`}>
+            ”
+          </span>
         </figure>
       </div>
     </section>
@@ -303,22 +311,28 @@ function RapportSenat() {
 
 /* ────────────────────────────────────────────
    Les avis, en bande qui défile. Une photo se dépose dans public/img/avis/
-   et se déclare ici.
+   et se déclare ici ; un clic sur la carte ouvre le site du domaine.
    ──────────────────────────────────────────── */
 
-const AVIS: Array<{ id: 'avis1' | 'avis2' | 'avis3' | 'avis4'; photo?: string }> = [
-  { id: 'avis1' },
-  { id: 'avis2' },
-  { id: 'avis3' },
-  { id: 'avis4' },
+const AVIS: Array<{ id: 'avis1' | 'avis2' | 'avis3' | 'avis4'; photo?: string; site: string }> = [
+  { id: 'avis1', photo: 'varambon.jpg', site: 'https://www.chateaudevarambon.fr/' },
+  { id: 'avis2', photo: 'brie.jpg', site: 'https://chateaudebrie.fr/' },
+  { id: 'avis3', photo: 'montastruc.jpg', site: 'https://montastruc.com/' },
+  { id: 'avis4', photo: 'paley.jpg', site: 'https://www.chateaudepaley.com/' },
 ];
 
-function CarteAvis({ id, photo, doublon }: (typeof AVIS)[number] & { doublon: boolean }) {
+function CarteAvis({ id, photo, site, doublon }: (typeof AVIS)[number] & { doublon: boolean }) {
   const { t } = useTranslation();
   return (
-    <article
+    <a
+      href={site}
+      target="_blank"
+      rel="noopener noreferrer"
       aria-hidden={doublon || undefined}
-      className="carte-avis mr-4 flex-[0_0_min(440px,80vw)] rounded-[14px] bg-white px-5 pb-6 pt-[22px] text-bleu sm:mr-6 sm:px-[26px] sm:pb-[26px] sm:pt-6"
+      // La copie de la boucle est cachée aux lecteurs d'écran : elle sort aussi
+      // de l'ordre de tabulation, sinon chaque lien serait atteint deux fois.
+      tabIndex={doublon ? -1 : undefined}
+      className="carte-avis block no-underline mr-4 flex-[0_0_min(440px,80vw)] rounded-[14px] bg-white px-5 pb-6 pt-[22px] text-bleu sm:mr-6 sm:px-[26px] sm:pb-[26px] sm:pt-6"
     >
       <header className="mb-4 flex justify-between gap-4">
         <div>
@@ -339,7 +353,7 @@ function CarteAvis({ id, photo, doublon }: (typeof AVIS)[number] & { doublon: bo
         />
       </header>
       <blockquote className="text-[16px] leading-[1.6] text-bleu">{t(`Avis.liste.${id}.texte`)}</blockquote>
-    </article>
+    </a>
   );
 }
 

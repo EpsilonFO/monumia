@@ -76,9 +76,8 @@
     "sources": "sources officielles suivies en continu"
   },
   "Citation": {
-    "nom": "Henri d’Anselme",
-    "role": "Cofondateur",
-    "texte": "28 ans, philosophe de formation, Henri est producteur, auteur de deux livres et influenceur patrimoine. Fondateur du média Le Chant des Cathédrales, il présente la série documentaire Les Chemins du Patrimoine sur Canal+ et tient une chronique sur Europe 1. Chez Monumia, il met son réseau et sa voix au service de la plateforme et veut rassembler autour d’elle une jeune génération décidée à sauver nos monuments.",
+    "texte": "Monumia répond au besoin essentiel de transparence et de décentralisation pour le patrimoine matériel et immatériel. Les propriétaires et les institutions trouvent enfin leur plateforme d’échange et de partage d’expérience en dehors de toute bureaucratie !",
+    "auteur": "Henri d’Anselme, cofondateur de Monumia",
     "photoAlt": "Portrait d’Henri d’Anselme"
   },
   "Senat": {
@@ -232,8 +231,8 @@
           "texte": "Bêta ouverte à plus de 50 testeurs. Monumia est référencé par la Demeure Historique."
         },
         "r5": {
-          "date": "[À compléter]",
-          "texte": "[Prochain jalon]"
+          "date": "7 décembre 2026",
+          "texte": "Lancement officiel de la plateforme !"
         }
       }
     },
@@ -242,20 +241,20 @@
       "paul": {
         "nom": "Paul Vacheret",
         "role": "Cofondateur",
-        "texte": "Vision et développement commercial. À l’origine de Monumia.",
+        "texte": "20 ans, étudiant-entrepreneur à l’EM Lyon, Paul est à l’origine du projet. Après avoir découvert ce patrimoine fascinant, il a à cœur de mettre son autre passion, l’entrepreneuriat, au service de nos monuments. Il est convaincu que la technologie, bien utilisée, ouvre des portes extraordinaires pour ce patrimoine exceptionnel.",
         "alt": "Portrait de Paul, cofondateur de Monumia"
       },
       "felix": {
         "nom": "Félix Ollivier",
         "role": "Cofondateur",
-        "texte": "Conception et développement. Expert en intelligence artificielle, il a construit la plateforme.",
+        "texte": "22 ans, Master en Mathématiques et Intelligence Artificielle à l’Université Paris-Saclay. Il a conçu et développé la plateforme, après avoir travaillé avec des entreprises du CAC 40 sur des outils d’IA de pointe.",
         "alt": "Portrait de Félix, cofondateur de Monumia"
       },
       "henri": {
         "nom": "Henri d’Anselme",
-        "role": "Ambassadeur",
-        "texte": "Auteur, producteur et présentateur des « Chemins du Patrimoine ».",
-        "alt": "Portrait d’Henri d’Anselme, ambassadeur de Monumia"
+        "role": "Cofondateur",
+        "texte": "28 ans, philosophe de formation, Henri est producteur, auteur de deux livres et influenceur patrimoine. Fondateur du média Le Chant des Cathédrales, il présente la série documentaire Les Chemins du Patrimoine sur Canal+ et tient une chronique sur Europe 1. Chez Monumia, il met son réseau et sa voix au service de la plateforme et veut rassembler autour d’elle une jeune génération décidée à sauver nos monuments.",
+        "alt": "Portrait d’Henri d’Anselme, cofondateur de Monumia"
       }
     },
     "devise": "Monumia, au service de ceux qui font vivre le patrimoine.",

@@ -8,7 +8,7 @@ const REPERES = ['r1', 'r2', 'r3', 'r4', 'r5'] as const;
 const MEMBRES = [
   { id: 'paul', photo: 'team-paul.jpg' },
   { id: 'felix', photo: 'team-felix.jpg' },
-  { id: 'henri', photo: 'team-henri.jpg' },
+  { id: 'henri', photo: 'henri-danselme.jpg' },
 ] as const;
 
 /* La genèse, racontée par Paul, et les repères datés à côté. */

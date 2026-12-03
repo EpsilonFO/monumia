@@ -80,6 +80,7 @@ function EnTete({ page }: { page: Page }) {
           {[
             [ANCRES.fonctions, t('Navigation.commentCaMarche')],
             [ANCRES.questions, t('Navigation.questions')],
+            [CHEMINS.equipe, t('Navigation.equipe')],
           ].map(([href, libelle]) => (
             <a
               key={href}
