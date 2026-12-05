@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { CarteMembre, LieuPropose } from '@/types';
 import {
-  basculerAvecRien, completion, manquants, nomDeLieuPropose, nomGenerique, parcoursConnu,
+  basculerAvecRien, completion, manquants, mentionne, nomDeLieuPropose, nomGenerique, parcoursConnu,
   SANS_AIDE, SANS_TRAVAUX,
 } from '@/lib/reseau';
 
@@ -80,6 +80,26 @@ describe('complétion du profil', () => {
     const c = carte({ bio: 'Présentation', ouverture: 'saison' });
     expect(manquants(c)).toEqual(['epoque', 'prochainChantier']);
     expect(completion(c)).toBe(50);
+  });
+});
+
+describe('mentionne', () => {
+  const noms = ['Jean V.', 'Jean V. de K.', 'Mathilde A.'];
+
+  it('reconnaît ma mention, où qu’elle soit dans le message', () => {
+    expect(mentionne('Bienvenue @Jean V. ! Deux noms à vous donner.', noms, 'Jean V.')).toBe(true);
+    expect(mentionne('Merci @Mathilde A. et @Jean V.', noms, 'Jean V.')).toBe(true);
+  });
+
+  it('ne me confond ni avec un homonyme plus long, ni avec mon nom sans arobase', () => {
+    expect(mentionne('Merci @Jean V. de K. pour le contact.', noms, 'Jean V.')).toBe(false);
+    expect(mentionne('J’ai croisé Jean V. hier.', noms, 'Jean V.')).toBe(false);
+    expect(mentionne('Merci @Mathilde A.', noms, 'Jean V.')).toBe(false);
+  });
+
+  it('me reconnaît même si l’annuaire ne me contient pas encore', () => {
+    expect(mentionne('Bonjour @Jean V.', ['Mathilde A.'], 'Jean V.')).toBe(true);
+    expect(mentionne('Bonjour @Jean V.', ['Mathilde A.'], '')).toBe(false);
   });
 });
 

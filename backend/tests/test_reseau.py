@@ -574,7 +574,6 @@ def test_le_profil_ne_montre_que_l_activite_des_canaux_partages(base):
     vu_par_louis = reseau.profil_complet(base, "louis", "helene")
     assert [a["texte"] for a in vu_par_louis["activite"]] == ["Public"]
     assert prive["id"] not in [g["id"] for g in vu_par_louis["groupes"]]
-    assert "ose_demander" in vu_par_louis["badges"]
     vu_par_paul = reseau.profil_complet(base, "paul", "helene")
     assert "Confidentiel" in [a["texte"] for a in vu_par_paul["activite"]]
 
@@ -920,7 +919,7 @@ def test_le_front_declare_les_memes_listes():
         ("GENRES_LIEU", reseau.GENRES_LIEU),
         ("GENRES_INFO", reseau.GENRES_INFO),
         ("EMOJIS", reseau.EMOJIS),
-        ("BADGES", ("fondateur", "grand_aidant", "ose_demander")),
+        ("BADGES", ("grand_aidant",)),
     ):
         assert _liste_du_front(nom) == attendu, nom
     source = FRONT.read_text(encoding="utf-8")

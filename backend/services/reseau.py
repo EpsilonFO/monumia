@@ -105,7 +105,6 @@ BAREME = {
 
 MESSAGES_PAR_CANAL = 400
 INFOS_MAX = 100
-RANG_FONDATEUR = 100
 AUTRES_LIEUX_MAX = 20
 
 # Photo de profil et bannière : des chemins dans le bucket privé des documents,
@@ -2001,15 +2000,11 @@ def _niveau(nb_messages: int) -> int:
     return 1 + sum(1 for seuil in (1, 4, 10, 25) if nb_messages >= seuil)
 
 
-def badges(profil: dict, *, demande: bool) -> list[str]:
+def badges(profil: dict) -> list[str]:
     """Les distinctions affichées sur un profil. Le front porte les libellés."""
     rendus = []
-    if (profil.get("numero") or RANG_FONDATEUR + 1) <= RANG_FONDATEUR:
-        rendus.append("fondateur")
     if int(profil.get("points") or 0) >= SEUIL_GRAND_AIDANT:
         rendus.append("grand_aidant")
-    if demande:
-        rendus.append("ose_demander")
     return rendus
 
 
@@ -2068,7 +2063,6 @@ def profil_complet(supabase: Client, user_id: str, cible_id: str) -> dict:
         or []
     )
     compte = Counter(m["canal_id"] for m in ecrits)
-    demande = any(m.get("demande_aide") for m in ecrits)
 
     activite: list[dict] = []
     for m in ecrits:
@@ -2157,7 +2151,7 @@ def profil_complet(supabase: Client, user_id: str, cible_id: str) -> dict:
             for c in sorted(canaux, key=lambda c: (c["genre"] != "discussion", c["nom"].lower()))
         ],
         "activite": activite[:5],
-        "badges": badges(cible, demande=demande),
+        "badges": badges(cible),
     }
 
 

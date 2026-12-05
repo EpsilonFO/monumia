@@ -12,6 +12,7 @@ import { useActionsCanal } from './actionsCanal';
 import { Compositeur } from './Compositeur';
 import { useReseauUi, type ArriveeCanal } from './contexte';
 import { memoriserDernierePage } from './dernierePage';
+import { AvatarAvecCarte } from './CarteMention';
 import { AvatarMembre, PastilleCanal } from './elements';
 import { EnTete } from './EnTete';
 import { useGestes } from './gestes';
@@ -218,7 +219,7 @@ function Fil({ canalId }: { canalId: string }) {
       >
         {direct ? (
           <div className="rz-intro">
-            <AvatarMembre id={canal.autreId} />
+            <AvatarAvecCarte id={canal.autreId} />
             <h2>{nom}</h2>
             {autre && (
               <>

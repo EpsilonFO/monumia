@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { MessageReseau } from '@/types';
-import { auteursDuFil, decouperMentions } from '@/lib/reseau';
+import { auteursDuFil, decouperMentions, mentionne } from '@/lib/reseau';
 import { useReseauStore } from '@/stores/useReseauStore';
-import { Mention } from './CarteMention';
+import { AvatarAvecCarte, Mention } from './CarteMention';
 import { AvatarMembre } from './elements';
 import { Icone } from './Icone';
 import { useLibelles } from './libelles';
@@ -85,10 +85,12 @@ export function MessageLigne({
   if (suite) classes.push('rz-cont');
   if (message.demandeAide) classes.push('rz-is-req');
   if (nouveau) classes.push('rz-new-in');
+  // On me parle : le message se détache du fil, comme une ligne surlignée.
+  if (moi && message.auteurId !== moi.userId && mentionne(message.texte, noms, moi.nom)) classes.push('rz-pour-moi');
 
   return (
     <div className={classes.join(' ')}>
-      <AvatarMembre id={message.auteurId} />
+      <AvatarAvecCarte id={message.auteurId} />
       <div style={{ minWidth: 0 }}>
         {!suite && (
           <div className="rz-msg-h">

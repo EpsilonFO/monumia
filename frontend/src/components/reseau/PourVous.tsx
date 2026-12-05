@@ -10,6 +10,7 @@ import {
 import { reseauService } from '@/services/reseau.service';
 import { useReseauStore } from '@/stores/useReseauStore';
 import type { ArriveeProfil } from './contexte';
+import { AvatarAvecCarte } from './CarteMention';
 import { AvatarMembre, Etoiles, Notation } from './elements';
 import { EnTete } from './EnTete';
 import { useGestes } from './gestes';
@@ -586,7 +587,7 @@ export function PourVous() {
                 <div className="rz-people" style={{ marginTop: 0 }}>
                   {aidants.slice(0, 4).map((m) => (
                     <div key={m.userId} className="rz-person">
-                      <AvatarMembre id={m.userId} />
+                      <AvatarAvecCarte id={m.userId} />
                       <div style={{ minWidth: 0 }}>
                         <Link className="rz-who" to={ROUTES.RESEAU_MEMBRE(m.userId)}>
                           {m.nom}

@@ -8,7 +8,7 @@ import { GENRES_INFO, prenomDe, taillePerimetre, type GenreInfo } from '@/lib/re
 import { reseauService } from '@/services/reseau.service';
 import { useReseauStore } from '@/stores/useReseauStore';
 import { useReseauUi } from './contexte';
-import { AvatarMembre } from './elements';
+import { AvatarAvecCarte } from './CarteMention';
 import { EnTete } from './EnTete';
 import { Fenetre } from './Fenetre';
 import { useGestes } from './gestes';
@@ -35,7 +35,7 @@ function CarteInfo({ info, onRecu }: { info: InfoReseau; onRecu: () => void }) {
   return (
     <article className="rz-info">
       <div className="rz-info-h">
-        <AvatarMembre id={info.auteurId} />
+        <AvatarAvecCarte id={info.auteurId} />
         <div style={{ minWidth: 0 }}>
           <Link className="rz-who" to={ROUTES.RESEAU_MEMBRE(info.auteurId)}>
             {libelles.nomMembre(info.auteurId)}

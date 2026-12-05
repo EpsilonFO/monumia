@@ -74,7 +74,7 @@ export type GenreInfo = (typeof GENRES_INFO)[number];
 
 export const EMOJIS = ['👍', '🙏', '❤️', '👋'] as const;
 
-export const BADGES = ['fondateur', 'grand_aidant', 'ose_demander'] as const;
+export const BADGES = ['grand_aidant'] as const;
 export type Badge = (typeof BADGES)[number];
 
 /** Ce que rapporte chaque geste, en points d'entraide. */
@@ -192,6 +192,16 @@ export function decouperMentions(texte: string, noms: readonly string[]): Segmen
   }
   if (fin < texte.length) segments.push({ texte: texte.slice(fin), mention: false });
   return segments;
+}
+
+/**
+ * Le message mentionne-t-il ce membre ? On passe par le même découpage que
+ * l'affichage, avec tout l'annuaire : « @Jean V. » ne doit pas être reconnu à
+ * l'intérieur de « @Jean V. de K. ».
+ */
+export function mentionne(texte: string, noms: readonly string[], nom: string): boolean {
+  if (!nom) return false;
+  return decouperMentions(texte, [...noms, nom]).some((s) => s.mention && s.texte === `@${nom}`);
 }
 
 /** Le « @début » en cours de frappe juste avant le curseur, s'il y en a un. */

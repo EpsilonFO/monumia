@@ -126,7 +126,7 @@
 .rz-msg{display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 12px;padding:6px 22px;position:relative}
 .rz-msg:hover{background:var(--rz-hover)}
 .rz-msg.rz-cont{padding-top:1px;padding-bottom:1px}
-.rz-msg.rz-cont > .rz-av{visibility:hidden;height:0}
+.rz-msg.rz-cont > .rz-av,.rz-msg.rz-cont > .rz-av-b{visibility:hidden;height:0}
 .rz-av{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px;flex:none;overflow:hidden}
 .rz-av img{width:100%;height:100%;object-fit:cover;display:block}
 .rz-msg-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
@@ -212,7 +212,6 @@
 .rz-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .rz-bdg{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 11px 3px 8px}
 .rz-bdg svg{width:14px;height:14px}
-.rz-bdg.rz-blue{background:var(--rz-accent-soft);color:var(--rz-accent-ink)}
 .rz-bdg.rz-gr{background:var(--rz-green-soft);color:var(--rz-green)}
 .rz-pf-act{display:flex;gap:8px;flex-wrap:wrap;padding-top:66px}
 .rz-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rz-line);border:1px solid var(--rz-line);border-radius:14px;overflow:hidden;margin-top:22px}
@@ -404,7 +403,6 @@ button.rz-stat:hover{background:var(--rz-hover)}
 .rz-stars{position:relative;display:inline-block;color:#E2DBCC;letter-spacing:1px;font-size:14px;line-height:1}
 .rz-stars::before{content:"★★★★★";position:absolute;inset:0 auto 0 0;width:var(--v);overflow:hidden;color:#F2A93B;white-space:nowrap}
 .rz-bdg.rz-gold{background:#FFF4D6;color:#8A6100}
-.rz-bdg.rz-violet{background:#F1EAFB;color:#6B3FA0}
 .rz-topc{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;color:#8A6100;background:#FFF4D6;border-radius:999px;padding:1px 8px}
 .rz-topc svg{width:12px;height:12px}
 .rz-pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -597,9 +595,17 @@ button.rz-stat:hover{background:var(--rz-hover)}
 .rz-sur-av { right: -4px; bottom: -4px; width: 36px; height: 36px; background: var(--rz-accent); border: 3px solid var(--rz-bg); }
 .rz-sur-av:hover { filter: brightness(1.15); }
 
-/* La carte d'un membre, ouverte en cliquant sa mention dans un message. */
+/* La carte d'un membre, ouverte en cliquant sa mention dans un message ou sa photo. */
+.rz-av-b { display: block; flex: none; align-self: start; border-radius: 10px; line-height: 0; }
+.rz-av-b:hover .rz-av { filter: brightness(.93); }
 .rz-body button.rz-at { font: inherit; font-weight: 600; cursor: pointer; }
 .rz-body button.rz-at:hover { background: color-mix(in srgb, var(--rz-accent) 18%, transparent); }
+
+/* Un message qui me mentionne : fond surligné et liseré orange, ma mention en orange. */
+.rz-msg.rz-pour-moi { background: color-mix(in srgb, var(--rz-orange) 9%, var(--rz-bg)); box-shadow: inset 3px 0 0 var(--rz-orange); }
+.rz-msg.rz-pour-moi:hover { background: color-mix(in srgb, var(--rz-orange) 13%, var(--rz-bg)); }
+.rz-body .rz-at.rz-moi { color: var(--rz-orange-ink); background: color-mix(in srgb, var(--rz-orange) 22%, transparent); }
+.rz-body button.rz-at.rz-moi:hover { background: color-mix(in srgb, var(--rz-orange) 32%, transparent); }
 .rz-mcard { border: 1px solid var(--rz-line); border-radius: 14px; background: var(--rz-bg); box-shadow: var(--rz-shadow); overflow: hidden; }
 .rz-mc-h { display: flex; align-items: center; gap: 12px; padding: 14px 14px 12px; }
 .rz-mc-h .rz-av { width: 52px; height: 52px; border-radius: 14px; font-size: 17px; }

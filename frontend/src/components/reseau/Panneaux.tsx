@@ -12,6 +12,7 @@ import { useReseauStore } from '@/stores/useReseauStore';
 import { useActionsCanal } from './actionsCanal';
 import { Compositeur } from './Compositeur';
 import { useReseauUi, type Panneau } from './contexte';
+import { AvatarAvecCarte } from './CarteMention';
 import { AvatarMembre, Etoiles, Notation } from './elements';
 import { useGestes } from './gestes';
 import { Icone } from './Icone';
@@ -325,7 +326,7 @@ function PanneauMembres({ panneau }: { panneau: Extract<Panneau, { genre: 'membr
             <div className="rz-replies">{t('groupes.demandes', { count: demandes.length })}</div>
             {demandes.map((id) => (
               <div key={id} className="rz-msg">
-                <AvatarMembre id={id} />
+                <AvatarAvecCarte id={id} />
                 <div style={{ minWidth: 0 }}>
                   <button className="rz-who" type="button" onClick={() => versProfil(id)}>
                     {libelles.nomMembre(id)}

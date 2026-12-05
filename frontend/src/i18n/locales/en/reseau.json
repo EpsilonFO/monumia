@@ -17,6 +17,7 @@
     "refuser": "Decline",
     "ecrire": "Message",
     "voirProfil": "View profile",
+    "voirCarte": "View {{nom}}’s card",
     "vous": "You",
     "equipe": "Monumia team",
     "et": " and ",
@@ -132,9 +133,7 @@
     "retour": "Lessons learned"
   },
   "badges": {
-    "fondateur": "Founding member no. {{numero}}",
-    "grand_aidant": "Pillar of the network",
-    "ose_demander": "Dares to ask for help"
+    "grand_aidant": "Pillar of the network"
   },
   "gains": {
     "demande": "Request sent · +{{points}} help points",

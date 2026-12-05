@@ -14,6 +14,7 @@ import { useReseauUi, type ArriveeProfil } from './contexte';
 import {
   ChercheApporteDialog, ModifierProfilDialog, ParcoursDialog, RecommanderDialog,
 } from './DialoguesProfil';
+import { AvatarAvecCarte } from './CarteMention';
 import { AvatarMembre, Engagement, Etoiles, PastilleCanal } from './elements';
 import { EnTete } from './EnTete';
 import { useGestes } from './gestes';
@@ -23,9 +24,7 @@ import { useLibelles } from './libelles';
 import { SceneLieu } from './SceneLieu';
 
 const HABITS: Record<Badge, { ton: string; icone: NomIcone }> = {
-  fondateur: { ton: 'rz-blue', icone: 'etoile' },
   grand_aidant: { ton: 'rz-gr', icone: 'main' },
-  ose_demander: { ton: 'rz-violet', icone: 'bulle' },
 };
 
 const ICONES_ACTIVITE: Record<ActiviteReseau['genre'], NomIcone> = {
@@ -259,7 +258,7 @@ function Profil({ userId }: { userId: string }) {
                 {(details?.badges ?? []).map((b) => (
                   <span key={b} className={`rz-bdg ${HABITS[b].ton}`}>
                     <Icone nom={HABITS[b].icone} />
-                    {t(`badges.${b}`, { numero: carte.numero ?? '' })}
+                    {t(`badges.${b}`)}
                   </span>
                 ))}
               </div>
@@ -527,7 +526,7 @@ function Profil({ userId }: { userId: string }) {
                   <div className="rz-recs">
                     {recommandations.map((r) => (
                       <div key={r.id} className="rz-rec">
-                        <AvatarMembre id={r.auteurId} />
+                        <AvatarAvecCarte id={r.auteurId} />
                         <div>
                           <Link className="rz-who" style={{ fontSize: 14 }} to={ROUTES.RESEAU_MEMBRE(r.auteurId)}>
                             {libelles.nomMembre(r.auteurId)}

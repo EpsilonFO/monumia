@@ -17,6 +17,7 @@
     "refuser": "Refuser",
     "ecrire": "Écrire",
     "voirProfil": "Voir le profil",
+    "voirCarte": "Voir la carte de {{nom}}",
     "vous": "Vous",
     "equipe": "Équipe Monumia",
     "et": " et ",
@@ -132,9 +133,7 @@
     "retour": "Retour d’expérience"
   },
   "badges": {
-    "fondateur": "Membre fondateur n° {{numero}}",
-    "grand_aidant": "Pilier de l’entraide",
-    "ose_demander": "Ose demander de l’aide"
+    "grand_aidant": "Pilier de l’entraide"
   },
   "gains": {
     "demande": "Demande envoyée · +{{points}} points d’entraide",
