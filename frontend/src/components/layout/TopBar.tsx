@@ -10,7 +10,6 @@ import { OwnerAccountMenu } from './ownerNav';
 import { NAV_BLOG, navItemsPour, type NavItem } from './nav-items';
 import { useOffre } from '@/hooks/useOffre';
 import { useRetourStore } from '@/stores/useRetourStore';
-import { SelecteurLangue } from '@/i18n/SelecteurLangue';
 
 /** « Retour à Château » → « Château » : la flèche dit déjà « retour ».
  *  Même chose en anglais : « Back to Château » → « Château ». */
@@ -85,10 +84,7 @@ export function TopBar() {
           ))}
         </nav>
 
-        {/* La langue, discrète à gauche du compte : présente sur toutes les pages
-            de l'espace, téléphone compris. */}
-        <div className="ml-auto flex items-center gap-3 md:gap-4">
-          <SelecteurLangue className="text-[14px] max-[380px]:text-[13px]" />
+        <div className="ml-auto flex items-center">
           <OwnerAccountMenu />
         </div>
       </div>
