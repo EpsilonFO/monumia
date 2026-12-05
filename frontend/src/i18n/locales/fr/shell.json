@@ -118,7 +118,11 @@
     "mesDocuments": "Mes documents",
     "documents": "Documents",
     "documentsTitre": "Vos pièces, réutilisables dans tous vos dossiers",
-    "blog": "Blog"
+    "blog": "Blog",
+    "reseau": "Réseau",
+    "reseauTitre": "L’entraide entre propriétaires de monuments",
+    "reseauNonLus_one": "{{count}} nouveau message",
+    "reseauNonLus_other": "{{count}} nouveaux messages"
   },
   "ownerNav": {
     "monCompte": "Mon compte"

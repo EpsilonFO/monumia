@@ -23,6 +23,7 @@ from routers import (
     notifications,
     projet_sharing,
     projets,
+    reseau,
     sharing,
     suivi,
     templates,
@@ -129,3 +130,4 @@ app.include_router(invitations.router)
 app.include_router(dashboard.router)
 app.include_router(waitlist.router)
 app.include_router(billing.router)
+app.include_router(reseau.router)

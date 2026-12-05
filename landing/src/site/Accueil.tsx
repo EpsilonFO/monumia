@@ -213,8 +213,8 @@ function Fonctions() {
 function Chiffres() {
   const { t } = useTranslation();
   const chiffres = [
-    { valeur: 750, prefixe: '+ ', libelle: t('Chiffres.aides') },
-    { valeur: 150, prefixe: '', libelle: t('Chiffres.sources') },
+    { valeur: 1500, prefixe: '+ ', libelle: t('Chiffres.aides') },
+    { valeur: 280, prefixe: '', libelle: t('Chiffres.sources') },
   ];
   return (
     <section className="bg-white pb-14 pt-2">

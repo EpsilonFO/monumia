@@ -50,6 +50,7 @@ const BlogLayout = differe(() => import('@/components/blog/BlogLayout'), 'BlogLa
 const BlogIndexPage = differe(() => import('@/pages/blog/BlogIndexPage'), 'BlogIndexPage');
 const BlogCategoryPage = differe(() => import('@/pages/blog/BlogCategoryPage'), 'BlogCategoryPage');
 const BlogArticlePage = differe(() => import('@/pages/blog/BlogArticlePage'), 'BlogArticlePage');
+const ReseauPage = differe(() => import('@/pages/reseau/ReseauPage'), 'ReseauPage');
 const AdminPage = differe(() => import('@/pages/admin/AdminPage'), 'AdminPage');
 const AdminStatsPage = differe(() => import('@/pages/admin/AdminStatsPage'), 'AdminStatsPage');
 const MonumentWizardPage = differe(() => import('@/pages/monuments/MonumentWizardPage'), 'MonumentWizardPage');
@@ -264,6 +265,8 @@ export const router = createBrowserRouter([
       { path: 'projets/:projetId/aides/:aideId', element: <AideProjectPage /> },
       { path: 'projets/:projetId/dossiers/:dossierId', element: <EnDiffere><DossierDetailPage /></EnDiffere> },
       { path: 'documents', element: <DocumentsPage /> },
+      // Monumia Réseau : ses sous-pages (canaux, profils, carte) sont routées dans la page.
+      { path: 'reseau/*', element: <EnDiffere><ReseauPage /></EnDiffere> },
       { path: 'profil', element: <ProfilePage /> },
       // Redirections legacy → liste des monuments
       { path: 'projets', element: <Navigate to={ROUTES.MONUMENTS} replace /> },

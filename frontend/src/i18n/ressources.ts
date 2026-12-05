@@ -18,6 +18,7 @@ import libAides from './locales/fr/libAides.json';
 import monuments from './locales/fr/monuments.json';
 import project from './locales/fr/project.json';
 import projets from './locales/fr/projets.json';
+import reseau from './locales/fr/reseau.json';
 import shell from './locales/fr/shell.json';
 
 export const ressourcesFr = {
@@ -35,6 +36,7 @@ export const ressourcesFr = {
   monuments,
   project,
   projets,
+  reseau,
   shell,
 };
 

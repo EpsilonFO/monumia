@@ -12,17 +12,30 @@ import {
 import { Button } from '@/components/ui/button';
 import { C } from '@/lib/brand';
 
-/**
- * Cadre de recadrage, en pixels CSS. Format 16:9 : c'est celui du héros du
- * tableau de bord, et la photo de profil sert les deux — un carré aurait été
- * retaillé une seconde fois à l'affichage, hors du contrôle de l'utilisateur.
- */
-const VUE_L = 320;
-const VUE_H = 180;
-/** Image produite : large pour le héros, légère pour les vignettes. */
-const SORTIE_L = 1280;
-const SORTIE_H = 720;
 const ZOOM_MAX = 4;
+
+/** Ce qu'on recadre dans quoi : le cadre visible, et l'image produite. */
+export interface CadreRecadrage {
+  /** Cadre visible, en pixels CSS. */
+  vueL: number;
+  vueH: number;
+  /** Image produite. */
+  sortieL: number;
+  sortieH: number;
+  /** Cadre montré en rond : la photo sera affichée ainsi. */
+  rond?: boolean;
+}
+
+/**
+ * Le cadre des photos de monument. Format 16:9 : c'est celui du héros du
+ * tableau de bord, et la photo de profil sert les deux, un carré aurait été
+ * retaillé une seconde fois à l'affichage, hors du contrôle de l'utilisateur.
+ * Image produite large pour le héros, légère pour les vignettes.
+ *
+ * Le réseau passe les siens : une photo de membre carrée (montrée en rond) et
+ * une bannière large et basse.
+ */
+const CADRE_MONUMENT: CadreRecadrage = { vueL: 320, vueH: 180, sortieL: 1280, sortieH: 720 };
 
 /** Ce qu'on recadre : un fichier fraîchement choisi, ou une URL signée. */
 export type CropSource = File | string;
@@ -36,6 +49,10 @@ interface PhotoCropDialogProps {
   onCropped: (file: File) => void | Promise<void>;
   /** Proposé dans le pied du dialogue quand une autre photo peut remplacer celle-ci. */
   onChooseAnother?: () => void;
+  /** Cadre, titre et consigne : ceux de la photo de monument par défaut. */
+  cadre?: CadreRecadrage;
+  titre?: string;
+  description?: string;
 }
 
 /** Identité de la source : changer de photo remonte le recadreur à neuf. */
@@ -57,21 +74,25 @@ export function PhotoCropDialog({
   busy = false,
   onCropped,
   onChooseAnother,
+  cadre = CADRE_MONUMENT,
+  titre,
+  description,
 }: PhotoCropDialogProps) {
   const { t } = useTranslation(['monuments', 'common']);
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-md">
         <DialogHeader>
-          <DialogTitle>{t('PhotoCropDialog.titre')}</DialogTitle>
+          <DialogTitle>{titre ?? t('PhotoCropDialog.titre')}</DialogTitle>
           <DialogDescription>
-            {t('PhotoCropDialog.description')}
+            {description ?? t('PhotoCropDialog.description')}
           </DialogDescription>
         </DialogHeader>
         {source && (
           <Recadreur
             key={sourceKey(source)}
             source={source}
+            cadre={cadre}
             busy={busy}
             onCropped={onCropped}
             onChooseAnother={onChooseAnother}
@@ -85,6 +106,7 @@ export function PhotoCropDialog({
 
 interface RecadreurProps {
   source: CropSource;
+  cadre: CadreRecadrage;
   busy: boolean;
   onCropped: (file: File) => void | Promise<void>;
   onChooseAnother?: () => void;
@@ -92,8 +114,9 @@ interface RecadreurProps {
 }
 
 /** Le cadre lui-même. Remonté à chaque nouvelle source, d'où l'état tout neuf. */
-function Recadreur({ source, busy, onCropped, onChooseAnother, onCancel }: RecadreurProps) {
+function Recadreur({ source, cadre, busy, onCropped, onChooseAnother, onCancel }: RecadreurProps) {
   const { t } = useTranslation(['monuments', 'common']);
+  const { vueL: VUE_L, vueH: VUE_H, sortieL: SORTIE_L, sortieH: SORTIE_H } = cadre;
   const [image, setImage] = useState<HTMLImageElement | null>(null);
   const [erreur, setErreur] = useState<string | null>(null);
   const [zoom, setZoom] = useState(1);
@@ -194,7 +217,7 @@ function Recadreur({ source, busy, onCropped, onChooseAnother, onCancel }: Recad
     <>
       <div className="flex flex-col items-center gap-4">
         <div
-          className="relative touch-none select-none overflow-hidden rounded-2xl"
+          className={`relative touch-none select-none overflow-hidden ${cadre.rond ? 'rounded-full' : 'rounded-2xl'}`}
           style={{
             width: VUE_L,
             height: VUE_H,

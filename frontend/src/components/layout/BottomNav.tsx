@@ -1,7 +1,8 @@
 import { NavLink } from 'react-router';
 import { cn } from '@/lib/utils';
 import { C } from '@/lib/brand';
-import { NAV_BLOG, navItemsPour } from './nav-items';
+import { navItemsPour } from './nav-items';
+import { PastilleReseau } from './PastilleReseau';
 import { ROUTES } from '@/constants/routes';
 import { Picto } from '@/components/shared/ecrans/Picto';
 import { useOffre } from '@/hooks/useOffre';
@@ -22,7 +23,7 @@ import { useOffre } from '@/hooks/useOffre';
  * les toasts au-dessus de la barre.
  */
 export function BottomNav() {
-  const items = [...navItemsPour(useOffre()), NAV_BLOG];
+  const items = navItemsPour(useOffre());
 
   return (
     <nav
@@ -44,7 +45,9 @@ export function BottomNav() {
               to={item.to}
               end={item.end}
               data-guide={item.to === ROUTES.DOCUMENTS ? 'monuments.documents' : undefined}
-              aria-label={item.label}
+              // Le nom accessible vient du contenu pour l'onglet Réseau : la
+              // pastille y ajoute « 3 nouveaux messages », qu'un aria-label tairait.
+              aria-label={item.to === ROUTES.RESEAU ? undefined : item.label}
               className={({ isActive }) =>
                 cn(
                   // 12 px sous 340 px de large (iPhone SE) : « Monuments » y était tronqué.
@@ -56,10 +59,11 @@ export function BottomNav() {
               {({ isActive }) => (
                 <>
                   <span
-                    className="flex h-8 w-16 items-center justify-center rounded-full transition-colors"
+                    className="relative flex h-8 w-16 items-center justify-center rounded-full transition-colors"
                     style={{ background: isActive ? C.paleBlue : 'transparent' }}
                   >
                     <Picto nom={item.picto} className="h-[25px] w-[25px] shrink-0" />
+                    {item.to === ROUTES.RESEAU && <PastilleReseau className="absolute right-[9px] top-[-2px]" />}
                   </span>
                   <span className="max-w-full truncate px-1">{item.court ?? item.label}</span>
                 </>

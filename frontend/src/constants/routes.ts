@@ -51,6 +51,14 @@ export const ROUTES = {
   PROJET_DOSSIER: (projetId: string, dossierId: string) => `/app/projets/${projetId}/dossiers/${dossierId}`,
 
   DOCUMENTS: '/app/documents',
+
+  // ── Monumia Réseau : l'espace d'entraide entre membres ──
+  /** « Pour vous ». Les sous-pages vivent dans `pages/reseau/ReseauPage`. */
+  RESEAU: '/app/reseau',
+  RESEAU_INFOS: '/app/reseau/infos',
+  RESEAU_CARTE: '/app/reseau/carte',
+  RESEAU_CANAL: (canalId: string) => `/app/reseau/c/${canalId}`,
+  RESEAU_MEMBRE: (userId: string) => `/app/reseau/membres/${userId}`,
   PROFIL: '/app/profil',
 
   /**

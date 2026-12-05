@@ -5,7 +5,9 @@ import { BottomNav } from './BottomNav';
 import { BienvenueBeta } from '@/components/shared/BienvenueBeta';
 import { useAuthStore } from '@/stores/useAuthStore';
 import { useBillingStore } from '@/stores/useBillingStore';
+import { useVeilleNonLusReseau } from '@/hooks/useVeilleNonLusReseau';
 import { dashboardService } from '@/services/dashboard.service';
+import { ROUTES } from '@/constants/routes';
 import '@/components/shared/ecrans/ecrans.css';
 
 export function AppLayout() {
@@ -38,8 +40,15 @@ export function AppLayout() {
     loadAccess();
   }, [token, loadAccess]);
 
+  // La pastille de l'onglet « Réseau » : les messages non lus, relus de loin.
+  useVeilleNonLusReseau();
+
   const mainRef = useRef<HTMLElement>(null);
   const { pathname } = useLocation();
+  // Monumia Réseau est une application dans l'application (barre latérale, fil,
+  // zone de saisie collée en bas) : il prend toute la place sous la barre haute
+  // et gère lui-même ses défilements.
+  const pleinCadre = pathname === ROUTES.RESEAU || pathname.startsWith(`${ROUTES.RESEAU}/`);
 
   useEffect(() => {
     mainRef.current?.scrollTo(0, 0);
@@ -55,12 +64,18 @@ export function AppLayout() {
           toujours réservée. Sans elle, passer d'un onglet court (fiche) à un
           onglet long (projets, documents) la faisait apparaître, et toute la
           colonne centrée sautait de sa largeur vers la gauche. */}
-      <main ref={mainRef} className="flex-1 overflow-y-auto [scrollbar-gutter:stable]">
-        {/* La largeur des maquettes d'écran (1180 px), agrandie par les deux zooms du 2026-09-30. */}
-        <div className="mx-auto w-[min(1343.5px,100%-36.5px)] pt-[18px] pb-[90px] md:pt-[26px]">
+      {pleinCadre ? (
+        <main ref={mainRef} className="min-h-0 flex-1 overflow-hidden">
           <Outlet />
-        </div>
-      </main>
+        </main>
+      ) : (
+        <main ref={mainRef} className="flex-1 overflow-y-auto [scrollbar-gutter:stable]">
+          {/* La largeur des maquettes d'écran (1180 px), agrandie par les deux zooms du 2026-09-30. */}
+          <div className="mx-auto w-[min(1343.5px,100%-36.5px)] pt-[18px] pb-[90px] md:pt-[26px]">
+            <Outlet />
+          </div>
+        </main>
+      )}
       <BottomNav />
       {/* Accueil des bêta-testeurs, une fois par compte : ne rend rien sans VITE_YBUG_ID. */}
       <BienvenueBeta />

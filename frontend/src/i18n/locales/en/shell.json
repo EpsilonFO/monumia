@@ -118,7 +118,11 @@
     "mesDocuments": "My documents",
     "documents": "Documents",
     "documentsTitre": "Your documents, reusable across all your applications",
-    "blog": "Blog"
+    "blog": "Blog",
+    "reseau": "Network",
+    "reseauTitre": "Mutual help between monument owners",
+    "reseauNonLus_one": "{{count}} new message",
+    "reseauNonLus_other": "{{count}} new messages"
   },
   "ownerNav": {
     "monCompte": "My account"

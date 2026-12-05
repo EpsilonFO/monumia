@@ -7,7 +7,8 @@ import { ROUTES } from '@/constants/routes';
 import { LogoMonumia } from '@/components/icons';
 import { Picto } from '@/components/shared/ecrans/Picto';
 import { OwnerAccountMenu } from './ownerNav';
-import { NAV_BLOG, navItemsPour, type NavItem } from './nav-items';
+import { navItemsPour, type NavItem } from './nav-items';
+import { PastilleReseau } from './PastilleReseau';
 import { useOffre } from '@/hooks/useOffre';
 import { useRetourStore } from '@/stores/useRetourStore';
 
@@ -25,10 +26,9 @@ function destinationRetour(libelle: string): string {
  */
 export function TopBar() {
   const { t } = useTranslation('shell');
-  // Onglets de la barre haute = nav privée (variable selon l'offre) + le Blog
-  // public (ressources).
+  // Onglets de la barre haute : la nav privée, variable selon l'offre.
   const offre = useOffre();
-  const topBarNavItems: NavItem[] = [...navItemsPour(offre), NAV_BLOG];
+  const topBarNavItems: NavItem[] = navItemsPour(offre);
   const retour = useRetourStore((s) => s.retour);
 
   return (
@@ -79,7 +79,14 @@ export function TopBar() {
               }
             >
               <Picto nom={item.picto} className="h-4 w-4 shrink-0" />
-              {item.label}
+              {item.to === ROUTES.RESEAU ? (
+                <span className="relative">
+                  {item.label}
+                  <PastilleReseau className="absolute -right-[15px] -top-[9px]" />
+                </span>
+              ) : (
+                item.label
+              )}
             </NavLink>
           ))}
         </nav>
