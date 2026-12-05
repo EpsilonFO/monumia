@@ -206,35 +206,11 @@
     "surtitre": "The team",
     "titre": "How Monumia began",
     "genese": {
-      "p1": "In December 2024, Notre-Dame de Paris reopened its doors. I was 18 and had just come back from travelling across several continents. I realised I knew little about my own country, and that its heritage was suffering without many people knowing it.",
-      "p2": "The first sketch of Monumia dates from those weeks. The starting question: why do so many small châteaux and municipalities know only the DRAC and the Fondation du patrimoine, when hundreds of funding schemes exist?",
-      "p3": "Félix joined me to build the platform, then Henri to spread the word. Nothing destined us to work together. We decided to stop waiting.",
-      "signature": "Paul Vacheret, co-founder"
-    },
-    "reperes": {
-      "aria": "Milestones",
-      "liste": {
-        "r1": {
-          "date": "December 2024",
-          "texte": "Notre-Dame reopens. First sketch of the project."
-        },
-        "r2": {
-          "date": "December 2025",
-          "texte": "Joined the Ventures Lab of the emlyon incubator."
-        },
-        "r3": {
-          "date": "July 2026",
-          "texte": "First real-world test, at the Château de Paley."
-        },
-        "r4": {
-          "date": "September 2026",
-          "texte": "Beta opened to more than 50 testers. Monumia is listed by the Demeure Historique."
-        },
-        "r5": {
-          "date": "[To be completed]",
-          "texte": "[Next milestone]"
-        }
-      }
+      "p1": "I have been lucky enough to travel to many countries, but it was only two years ago that I realised how little I knew my own country, France. It struck me in front of Notre-Dame, spellbound by the beauty of the monument and steeped in its mystique.",
+      "p2": "That realisation made me want to set out and discover our monuments. I wanted to see everything, visit everything. Along the way, the fascination born in front of Notre-Dame only grew. Some of these buildings are a thousand years old, others were built over several centuries, and each one has its own story and its share of masterpiece.",
+      "p3": "I soon noticed that many of them were left in the background, through no fault of their own. I wanted to make them known, so that others could make the same discovery I had. I started by filming them with a drone to reveal their beauty to as many people as possible.",
+      "p4": "Talking with owners and local councillors, I understood that almost all of them ran into the same problem: finding the grants to restore and showcase their monument. The funding exists, but it is bogged down in an administrative maze. Identifying it and understanding what applications require takes expertise that many people do not have.",
+      "p5": "That is where Monumia was born, with one conviction: make the information accessible and bring the funding portals together in one place, so that a tedious, complex and costly search becomes simple. The people who commit themselves to our heritage are true heroes, and I want them to be able to devote their time to their calling."
     },
     "titreMembres": "Together, we are building Monumia",
     "membres": {
@@ -258,9 +234,6 @@
       }
     },
     "devise": "Monumia, serving everyone who keeps heritage alive.",
-    "partenaires": {
-      "demeureHistorique": "Company listed by the Demeure Historique"
-    },
     "trouver": "Find the funding for my monument",
     "ecrire": "Write to the team"
   }

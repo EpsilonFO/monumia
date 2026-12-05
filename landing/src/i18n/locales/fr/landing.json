@@ -42,7 +42,7 @@
   },
   "Hero": {
     "titre": "Le guichet unique des aides",
-    "titreSuite": "pour le patrimoine monumental",
+    "titreSuite": "pour le Patrimoine",
     "accroche": "Monumia vous accompagne pour mobiliser les aides publiques et privées pour restaurer et valoriser votre monument.",
     "reassurance": "En quelques minutes. Gratuit, sans engagement. Monument protégé ou non.",
     "photoAlt": "L’église abbatiale de Bassac et son clocher roman, sous un ciel bleu.",
@@ -206,35 +206,11 @@
     "surtitre": "L’équipe",
     "titre": "Comment Monumia est né",
     "genese": {
-      "p1": "En décembre 2024, Notre-Dame de Paris rouvre ses portes. J’ai 18 ans et je rentre de voyages sur plusieurs continents. Je me rends compte que je connais mal mon propre pays, et que son patrimoine souffre sans que beaucoup de gens le sachent.",
-      "p2": "La première esquisse de Monumia date de ces semaines-là. Une question de départ : pourquoi tant de petits châteaux et de communes ne connaissent-ils que la DRAC et la Fondation du patrimoine, alors que des centaines d’aides existent ?",
-      "p3": "Félix m’a rejoint pour construire la plateforme, puis Henri pour la faire connaître. Rien ne nous prédestinait à travailler ensemble. Nous avons décidé de ne plus attendre.",
-      "signature": "Paul Vacheret, cofondateur"
-    },
-    "reperes": {
-      "aria": "Repères",
-      "liste": {
-        "r1": {
-          "date": "Décembre 2024",
-          "texte": "Réouverture de Notre-Dame. Première esquisse du projet."
-        },
-        "r2": {
-          "date": "Décembre 2025",
-          "texte": "Entrée au Ventures Lab de l’incubateur emlyon."
-        },
-        "r3": {
-          "date": "Juillet 2026",
-          "texte": "Premier test en conditions réelles, au château de Paley."
-        },
-        "r4": {
-          "date": "Septembre 2026",
-          "texte": "Bêta ouverte à plus de 50 testeurs. Monumia est référencé par la Demeure Historique."
-        },
-        "r5": {
-          "date": "7 décembre 2026",
-          "texte": "Lancement officiel de la plateforme !"
-        }
-      }
+      "p1": "J’ai eu la chance de voyager dans de nombreux pays, mais c’est seulement il y a deux ans que j’ai réalisé que je connaissais mal mon propre pays, la France. C’est devant Notre-Dame que j’en ai pris conscience, subjugué par la beauté du monument et imprégné de sa mysticité.",
+      "p2": "Cette prise de conscience m’a donné envie de partir à la découverte de nos monuments. Je voulais tout voir, tout visiter. Chemin faisant, la fascination née devant Notre-Dame n’a fait que grandir. Certains de ces édifices sont millénaires, d’autres ont été bâtis sur plusieurs siècles, et chacun a son histoire et sa part de chef-d’œuvre.",
+      "p3": "J’ai vite remarqué que beaucoup d’entre eux restaient relégués au second plan, malgré eux. J’ai voulu les faire connaître, pour que d’autres fassent la même découverte que moi. J’ai commencé par les filmer au drone pour révéler leur beauté au plus grand nombre.",
+      "p4": "En échangeant avec les propriétaires et les élus locaux, j’ai compris que presque tous butaient sur le même problème : trouver les subventions pour restaurer et valoriser leur monument. Ces aides existent, mais elles sont enlisées dans un maquis administratif. Pour les identifier et comprendre ce qu’attendent les dossiers, il faut une expertise que beaucoup n’ont pas.",
+      "p5": "Monumia est né de là, avec une conviction : rendre l’information accessible et centraliser les portails d’aides, pour qu’une recherche fastidieuse, complexe et coûteuse devienne simple. Ceux qui s’engagent pour notre patrimoine sont de véritables héros, et je veux qu’ils puissent consacrer leur temps à leur vocation."
     },
     "titreMembres": "Ensemble, nous portons Monumia",
     "membres": {
@@ -258,9 +234,6 @@
       }
     },
     "devise": "Monumia, au service de ceux qui font vivre le patrimoine.",
-    "partenaires": {
-      "demeureHistorique": "Entreprise référencée par la Demeure Historique"
-    },
     "trouver": "Trouver les aides de mon monument",
     "ecrire": "Écrire à l’équipe"
   }
